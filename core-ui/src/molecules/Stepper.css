@@ -1,0 +1,13 @@
+.cui-stepper { container-type: inline-size; display: flex; flex-wrap: wrap; gap: var(--cui-sys-space-md); width: 100%; margin: 0; padding: 0; list-style: none; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-stepper__step { display: flex; flex: 1 1 6rem; min-width: 0; align-items: flex-start; gap: var(--cui-sys-space-md); padding-block-start: var(--cui-sys-space-lg); border-block-start: 3px solid var(--cui-comp-stepper-step-border); color: var(--cui-comp-stepper-step-text); }
+.cui-stepper__step--done { border-block-start-color: var(--cui-comp-stepper-step-done-border); }
+.cui-stepper__step--current { border-block-start-color: var(--cui-comp-stepper-step-border-current); }
+.cui-stepper__marker { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 24px; height: 24px; border: 1px solid var(--cui-comp-stepper-marker-border); border-radius: var(--cui-sys-radius-full); font-size: 0.75rem; font-weight: 600; }
+.cui-stepper__step--done .cui-stepper__marker { border-color: var(--cui-comp-stepper-step-done-marker-border); background: var(--cui-comp-stepper-step-done-marker-bg); color: var(--cui-comp-stepper-step-done-marker-text); }
+.cui-stepper__step--current .cui-stepper__marker { border-color: var(--cui-comp-stepper-step-marker-border-current); color: var(--cui-comp-stepper-step-marker-text-current); }
+.cui-stepper__text { display: flex; flex-direction: column; min-width: 0; }
+.cui-stepper__label { font-weight: 600; color: var(--cui-comp-stepper-label-text); }
+@container (max-width: 20rem) {
+  .cui-stepper__step { flex: 1 1 0; flex-direction: column; }
+  .cui-stepper__label { overflow-wrap: anywhere; font-size: 0.75rem; }
+}

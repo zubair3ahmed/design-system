@@ -1,0 +1,60 @@
+/* ---------- Input and Select ---------- */
+.cui-field { display: flex; flex-direction: column; gap: var(--cui-sys-space-sm); width: 100%; max-width: 320px; font-family: var(--cui-sys-font-family-sans); }
+.cui-field__label { font: 500 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-field-label-text); }
+.cui-field__box {
+  display: flex;
+  align-items: center;
+  gap: var(--cui-sys-space-md);
+  min-height: var(--cui-sys-size-field);
+  padding-inline: var(--cui-sys-space-lg);
+  border: 1px solid var(--cui-comp-field-box-border);
+  border-radius: var(--cui-sys-radius-control);
+  background: var(--cui-comp-field-box-bg);
+  box-shadow: var(--cui-sys-elevation-xs);
+  color: var(--cui-comp-field-box-icon);
+}
+.cui-field__box svg { width: 20px; height: 20px; flex: none; }
+.cui-field__control {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cui-comp-field-control-text);
+  font: 400 1rem/1.5 var(--cui-sys-font-family-sans);
+  outline: none; /* the box draws the focus indicator */
+}
+.cui-field__control:focus-visible { outline: none; }
+.cui-field__control::placeholder { color: var(--cui-comp-field-control-placeholder-text); }
+.cui-field--sm .cui-field__box { min-height: var(--cui-sys-size-control-sm); gap: var(--cui-sys-space-md); }
+.cui-field--sm .cui-field__control { font-size: 0.875rem; line-height: 1.45; }
+.cui-field--sm .cui-field__box svg { width: 16px; height: 16px; }
+.cui-required { margin-inline-start: var(--cui-sys-space-xxs); color: var(--cui-comp-required-text); }
+.cui-field__error, .cui-field__hint { display: block; }
+.cui-field__error { font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-field-error-text); }
+.cui-field__hint { font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-field-hint-text); }
+.cui-field__box:hover { border-color: var(--cui-comp-field-box-border-hover); }
+.cui-field__box:focus-within {
+  border-color: var(--cui-comp-field-box-border-focus);
+  box-shadow: inset 0 0 0 1px var(--cui-comp-field-box-ring-focus), var(--cui-sys-focus-ring-brand);
+  outline: 2px solid transparent; /* keeps focus visible in forced-colors mode */
+}
+.cui-field--error .cui-field__box { border-color: var(--cui-comp-field-box-border-invalid); box-shadow: inset 0 0 0 1px var(--cui-comp-field-box-ring-invalid); }
+.cui-field--error .cui-field__box:focus-within { box-shadow: inset 0 0 0 1px var(--cui-comp-field-box-ring-invalid-focus), var(--cui-sys-focus-ring-error); }
+.cui-choice--error .cui-choice__input { border-color: var(--cui-comp-choice-error-input-border); }
+.cui-field--readonly .cui-field__box { background: var(--cui-comp-field-readonly-box-bg); }
+.cui-field__box--textarea { padding-block: var(--cui-sys-space-md); }
+.cui-field__box--textarea textarea { min-height: 72px; resize: vertical; }
+.cui-field__error-icon { color: var(--cui-comp-field-error-icon-icon); }
+.cui-field--disabled .cui-field__box { background: var(--cui-comp-field-box-bg-disabled); border-color: var(--cui-comp-field-box-border-disabled); box-shadow: none; color: var(--cui-comp-field-box-icon-disabled); cursor: not-allowed; }
+.cui-field--disabled .cui-field__control { color: var(--cui-comp-field-control-text-disabled); cursor: not-allowed; }
+.cui-field--disabled .cui-field__control::placeholder { color: var(--cui-comp-field-control-placeholder-text-disabled); cursor: not-allowed; }
+.cui-field--disabled .cui-field__label { color: var(--cui-comp-field-label-text-disabled); }
+.cui-field--disabled .cui-field__hint { color: var(--cui-comp-field-hint-text-disabled); }
+
+.cui-field__box--select { position: relative; padding-inline: 0; }
+.cui-field__box--select select { appearance: none; padding-inline: var(--cui-sys-space-lg) 44px; cursor: pointer; text-overflow: ellipsis; }
+.cui-field__box--select select option { background: var(--cui-comp-field-box-select-option-bg); color: var(--cui-comp-field-box-select-option-text); }
+.cui-field__box--select > .cui-icon { position: absolute; inset-inline-end: var(--cui-sys-space-lg); pointer-events: none; }
+.cui-field__box--select > .cui-field__error-icon { inset-inline-end: 40px; }

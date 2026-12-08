@@ -4,13 +4,19 @@ import { AppShell, Button, CommandPalette, ConfirmProvider, Icon, Nav, NavItem, 
 import { AIPatterns } from './ai';
 import { Copilot } from './copilot';
 import { Dashboard } from './dashboard';
-import { Actions, Colors, Data, Feedback, Forms, Foundations, Guidelines, Navigation, Overlays, Overview } from './pages';
+import { Tokens } from './tokens';
+import { Account, Analytics, AuditLog, Billing, Help, Notifications, Projects, Settings } from './app-pages';
+import { Atomic } from './atomic';
+import { SCREENS } from './screens';
+import { Actions, Data, Feedback, Forms, Foundations, Guidelines, Navigation, Overlays, Overview } from './pages';
 
 const SECTIONS = [
-  { title: 'Start', pages: [['overview', 'Overview'], ['dashboard', 'Sample screen'], ['guidelines', 'Guidelines']] },
+  { title: 'Start', pages: [['overview', 'Overview'], ['atomic', 'Atomic design'], ['guidelines', 'Guidelines']] },
+  { title: 'Pages', pages: [['analytics', 'Dashboard'], ['dashboard', 'Team'], ['account', 'Account detail'], ['projects', 'Projects'], ['billing', 'Billing'], ['settings', 'Settings'], ['notifications', 'Notifications'], ['audit', 'Audit log'], ['help', 'Help']] },
   { title: 'AI', pages: [['ai', 'AI patterns'], ['copilot', 'Copilot sample']] },
-  { title: 'Foundations', pages: [['colors', 'Colour'], ['foundations', 'Type and shape']] },
+  { title: 'Foundations', pages: [['colors', 'Tokens'], ['foundations', 'Type and shape']] },
   { title: 'Components', pages: [['actions', 'Actions'], ['forms', 'Forms'], ['feedback', 'Feedback'], ['overlays', 'Overlays'], ['navigation', 'Navigation'], ['data', 'Data display']] },
+  { title: 'Full screens', pages: SCREENS.map(([id, label]) => [`screen/${id}`, label] as const) },
 ] as const;
 
 const ALL = SECTIONS.flatMap((s) => s.pages.map(([id, label]) => ({ id: id as string, label: label as string, group: s.title as string })));
@@ -52,11 +58,20 @@ function App() {
 
   const pages: Record<string, () => React.ReactNode> = {
     overview: () => <Overview />,
+    atomic: () => <Atomic />,
+    analytics: () => <Analytics />,
+    account: () => <Account />,
+    projects: () => <Projects />,
+    billing: () => <Billing />,
+    settings: () => <Settings />,
+    notifications: () => <Notifications />,
+    audit: () => <AuditLog />,
+    help: () => <Help />,
     dashboard: () => <Dashboard />,
     ai: () => <AIPatterns />,
     copilot: () => <Copilot />,
     guidelines: () => <Guidelines />,
-    colors: () => <Colors theme={theme} />,
+    colors: () => <Tokens theme={theme} />,
     foundations: () => <Foundations />,
     actions: () => <Actions />,
     forms: () => <Forms />,
@@ -65,6 +80,17 @@ function App() {
     navigation: () => <Navigation />,
     data: () => <Data />,
   };
+
+  // Full screens own the whole window, with one link back.
+  const screen = SCREENS.find(([id]) => route === `screen/${id}`);
+  if (screen) {
+    return (
+      <>
+        <a className="back-to-docs" href="#/atomic">Back to docs</a>
+        <div key={route}>{screen[2]()}</div>
+      </>
+    );
+  }
 
   return (
     <AppShell

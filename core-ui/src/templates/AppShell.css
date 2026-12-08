@@ -1,0 +1,11 @@
+/* ---------- App shell ---------- */
+.cui-shell { display: flex; flex-direction: column; overflow: hidden; background: var(--cui-comp-shell-bg); color: var(--cui-comp-shell-text); font-family: var(--cui-sys-font-family-sans); }
+.cui-skip { position: absolute; inset-inline-start: var(--cui-sys-space-md); top: -100px; z-index: var(--cui-sys-layer-toast); padding: var(--cui-sys-space-md) var(--cui-sys-space-lg); border-radius: var(--cui-sys-radius-control); background: var(--cui-comp-skip-bg); color: var(--cui-comp-skip-text) !important; font-size: 0.875rem; font-weight: 600; }
+.cui-skip:focus { top: var(--cui-sys-space-md); }
+.cui-shell__header { flex-wrap: wrap; padding-block: var(--cui-sys-space-md); display: flex; flex: none; align-items: center; gap: var(--cui-sys-space-lg); min-height: 56px; padding-inline: var(--cui-sys-space-xl); border-block-end: 1px solid var(--cui-comp-shell-header-border); }
+.cui-shell__body { display: flex; flex: 1; min-height: 0; }
+.cui-shell__sidebar { flex: none; width: 240px; overflow-y: auto; padding: var(--cui-sys-space-lg); border-inline-end: 1px solid var(--cui-comp-shell-sidebar-border); }
+.cui-shell__main { position: relative; flex: 1; min-width: 0; overflow-y: auto; }
+.cui-shell__main:focus { outline: none; }
+.cui-shell__aside { flex: none; width: 280px; overflow-y: auto; padding: var(--cui-sys-space-xl); border-inline-start: 1px solid var(--cui-comp-shell-aside-border); }
+@media (max-width: 1023px) { .cui-shell__aside { display: none; } }

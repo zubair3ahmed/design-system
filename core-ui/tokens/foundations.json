@@ -1,0 +1,25 @@
+{
+  "$comment": "Tokens that exist only in code (not Figma variables). {ref.category.name} is an alias.",
+  "ref": {
+    "color": { "scrim": "rgb(10 13 23 / 60%)" },
+    "font-family": { "sans": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" },
+    "size": { "700": "28px", "800": "32px", "900": "36px", "1000": "40px", "1200": "48px" },
+    "duration": { "150": "150ms", "200": "200ms" },
+    "easing": { "out": "cubic-bezier(0.24, 1, 0.4, 1)" },
+    "layer": { "1": "1", "10": "10", "100": "100", "1000": "1000" }
+  },
+  "sys": {
+    "color": { "bg-scrim": "{ref.color.scrim}" },
+    "font-family": { "sans": "{ref.font-family.sans}" },
+    "radius": { "control": "{sys.radius.md}", "panel": "{sys.radius.xl}", "indicator": "{sys.radius.sm}" },
+    "size": { "control-sm": "{ref.size.900}", "control-md": "{ref.size.1000}", "control-lg": "{ref.size.1200}", "field": "{ref.size.1200}" },
+    "motion": { "duration-fast": "{ref.duration.150}", "duration-medium": "{ref.duration.200}", "easing-standard": "{ref.easing.out}" },
+    "layer": { "raised": "{ref.layer.1}", "sticky": "{ref.layer.10}", "overlay": "{ref.layer.100}", "toast": "{ref.layer.1000}" }
+  },
+  "density": {
+    "compact": {
+      "radius": { "control": "{sys.radius.sm}", "panel": "{sys.radius.md}", "indicator": "{sys.radius.xs}" },
+      "size": { "control-sm": "{ref.size.700}", "control-md": "{ref.size.800}", "control-lg": "{ref.size.1000}", "field": "{ref.size.800}" }
+    }
+  }
+}

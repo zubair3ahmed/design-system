@@ -1,0 +1,17 @@
+/* ---------- Compact density ---------- */
+/* Saas UI conventions: compact density sizing for components. The size tokens switch in tokens.css. */
+/* data-density="compact" applies Saas UI sizing: 32px controls, 6px radius, 14px text. Mouse only. */
+@media (pointer: fine) {
+  [data-density='compact'] .cui-btn { padding-block: 2px; font-size: 0.875rem; line-height: 1.45; }
+  [data-density='compact'] .cui-btn svg, [data-density='compact'] .cui-btn .cui-spinner { width: 16px; height: 16px; }
+  [data-density='compact'] .cui-btn-group__item { padding-block: 2px; }
+  [data-density='compact'] .cui-field__control { font-size: 0.875rem; line-height: 1.45; }
+  [data-density='compact'] .cui-field__box { padding-inline: var(--cui-sys-space-md); }
+  [data-density='compact'] .cui-field__box--select { padding-inline: 0; }
+  [data-density='compact'] .cui-nav__item { min-height: 32px; padding-block: var(--cui-sys-space-xs); font-size: 0.875rem; }
+  [data-density='compact'] .cui-nav__item svg { width: 16px; height: 16px; }
+  [data-density='compact'] .cui-menu__item { min-height: 32px; padding-block: var(--cui-sys-space-xs); }
+  [data-density='compact'] .cui-tab { min-height: 36px; padding-block: var(--cui-sys-space-md); }
+  [data-density='compact'] .cui-table__th, [data-density='compact'] .cui-table__td { padding: var(--cui-sys-space-md) var(--cui-sys-space-lg); }
+  [data-density='compact'] .cui-pagination__item { min-width: 32px; height: 32px; }
+}

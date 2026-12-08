@@ -20,7 +20,7 @@ await build({
   external: ['react', 'react-dom', 'react/jsx-runtime'],
   banner: { js: "'use client';" },
 });
-await build({ entryPoints: ['src/styles/index.css'], outfile: 'dist/styles.css', bundle: true });
+await build({ entryPoints: ['src/styles.css'], outfile: 'dist/styles.css', bundle: true });
 
 run('node_modules/.bin/tsc', ['--emitDeclarationOnly']);
 console.log('built dist/');

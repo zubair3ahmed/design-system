@@ -1,0 +1,3 @@
+.cui-link { color: var(--cui-comp-link-text); text-decoration: underline; text-underline-offset: 2px; border-radius: var(--cui-sys-radius-xs); }
+.cui-link:hover { text-decoration-thickness: 2px; }
+.cui-link--muted { color: var(--cui-comp-link-muted-text); }

@@ -1,0 +1,31 @@
+/* ---------- Avatar ---------- */
+.cui-avatar { position: relative; display: inline-flex; flex: none; font-family: var(--cui-sys-font-family-sans); font-weight: 600; }
+.cui-avatar__face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--cui-comp-avatar-face-border);
+  border-radius: var(--cui-sys-radius-full);
+  background: var(--cui-comp-avatar-face-bg);
+  color: var(--cui-comp-avatar-face-text);
+}
+.cui-avatar__face img { width: 100%; height: 100%; object-fit: cover; }
+.cui-avatar__status { position: absolute; inset-block-end: 0; inset-inline-end: 0; border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-avatar-status-bg); box-shadow: 0 0 0 1.5px var(--cui-comp-avatar-status-ring); }
+.cui-avatar--xs { width: 24px; height: 24px; font-size: 0.75rem; }
+.cui-avatar--sm { width: 32px; height: 32px; font-size: 0.875rem; }
+.cui-avatar--md { width: 40px; height: 40px; font-size: 0.875rem; }
+.cui-avatar--lg { width: 48px; height: 48px; font-size: 1rem; }
+.cui-avatar--xl { width: 56px; height: 56px; font-size: 1.125rem; }
+.cui-avatar--xs .cui-icon { width: 14px; height: 14px; }
+.cui-avatar--sm .cui-icon { width: 16px; height: 16px; }
+.cui-avatar--md .cui-icon { width: 20px; height: 20px; }
+.cui-avatar--lg .cui-icon { width: 24px; height: 24px; }
+.cui-avatar--xl .cui-icon { width: 28px; height: 28px; }
+.cui-avatar--xs .cui-avatar__status { width: 6px; height: 6px; }
+.cui-avatar--sm .cui-avatar__status { width: 8px; height: 8px; }
+.cui-avatar--md .cui-avatar__status { width: 10px; height: 10px; }
+.cui-avatar--lg .cui-avatar__status { width: 12px; height: 12px; }
+.cui-avatar--xl .cui-avatar__status { width: 14px; height: 14px; }

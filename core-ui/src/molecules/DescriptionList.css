@@ -1,0 +1,5 @@
+.cui-dl { width: 100%; margin: 0; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-dl__row { display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); gap: var(--cui-sys-space-xs) var(--cui-sys-space-xl); padding-block: var(--cui-sys-space-lg); border-block-end: 1px solid var(--cui-comp-dl-row-border); }
+.cui-dl__label { color: var(--cui-comp-dl-label-text); }
+.cui-dl__value { margin: 0; color: var(--cui-comp-dl-value-text); overflow-wrap: anywhere; }
+@media (max-width: 479px) { .cui-dl__row { grid-template-columns: minmax(0, 1fr); } }

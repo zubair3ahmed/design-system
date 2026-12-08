@@ -7,10 +7,12 @@
 | Path | What it is |
 |---|---|
 | [`core-ui/`](core-ui) | The component library, `@core-ui/react` |
-| [`core-ui/README.md`](core-ui/README.md) | Install, theming, component list and known limits |
+| [`core-ui/README.md`](core-ui/README.md) | Install, theming, tokens, component list and known limits |
+| [`core-ui/TOKEN-MIGRATION.md`](core-ui/TOKEN-MIGRATION.md) | Old to new token names (0.3 to 0.4) |
 | [`core-ui/AI-PATTERNS.md`](core-ui/AI-PATTERNS.md) | Rules for assistants and agents: when to act, ask or hand over |
-| [`core-ui/website/`](core-ui/website) | Documentation site: live demos, a sample screen and a copilot sample |
-| [`core-ui/tokens/`](core-ui/tokens) | Colour, type, spacing and other tokens |
+| [`core-ui/website/`](core-ui/website) | Documentation site: live demos, example product pages and a copilot sample |
+| [`core-ui/src/`](core-ui/src) | Components by atomic level: atoms, molecules, organisms, templates |
+| [`core-ui/tokens/`](core-ui/tokens) | Three token tiers: reference, system, component |
 | [`core-ui-audit.md`](core-ui-audit.md) | Audit of the original Figma file and an earlier code export, written before this library |
 
 ## Run the documentation site

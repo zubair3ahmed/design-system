@@ -1,0 +1,61 @@
+/* ---------- Base ---------- */
+/* Shared rules. No global element styling: only .cui-* elements are touched. */
+[class^='cui-'],
+[class*=' cui-'],
+[class^='cui-']::before,
+[class^='cui-']::after {
+  box-sizing: border-box;
+}
+
+:where([class^='cui-'], [class*=' cui-']):where(h1, h2, h3, h4, h5, h6, p, ul, ol, fieldset, legend) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  list-style: none;
+}
+
+/* Zero specificity, so component rules always win over this reset. */
+:where(button[class^='cui-'], a[class^='cui-']) {
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+button[class^='cui-']:disabled {
+  cursor: not-allowed;
+}
+
+[class^='cui-']:focus-visible {
+  outline: 2px solid var(--cui-comp-focus-outline-focus);
+  outline-offset: 2px;
+}
+
+.cui-icon {
+  display: inline-block;
+  flex: none;
+}
+
+[dir='rtl'] .cui-flip {
+  transform: scaleX(-1);
+}
+
+.cui-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class^='cui-'],
+  [class^='cui-']::after {
+    transition: none !important;
+  }
+}

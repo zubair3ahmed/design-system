@@ -1,0 +1,13 @@
+/* ---------- AgentPlan ---------- */
+.cui-plan { display: flex; flex-direction: column; gap: var(--cui-sys-space-lg); font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-plan__step { display: flex; align-items: flex-start; gap: var(--cui-sys-space-md); }
+.cui-plan__marker { display: flex; flex: none; align-items: center; justify-content: center; width: 20px; height: 20px; border: 1px solid var(--cui-comp-plan-marker-border); border-radius: var(--cui-sys-radius-full); color: var(--cui-comp-plan-marker-icon); }
+.cui-plan__marker svg { width: 12px; height: 12px; }
+.cui-plan__marker .cui-spinner { width: 12px; height: 12px; }
+.cui-plan__step--done .cui-plan__marker { border-color: var(--cui-comp-plan-step-done-marker-border); color: var(--cui-comp-plan-step-done-marker-icon); }
+.cui-plan__step--active .cui-plan__marker { border-color: transparent; color: var(--cui-comp-plan-step-active-marker-icon); }
+.cui-plan__step--waiting .cui-plan__marker { border-color: var(--cui-comp-plan-step-waiting-marker-border); color: var(--cui-comp-plan-step-waiting-marker-icon); }
+.cui-plan__step--failed .cui-plan__marker { border-color: var(--cui-comp-plan-step-failed-marker-border); color: var(--cui-comp-plan-step-failed-marker-icon); }
+.cui-plan__text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.cui-plan__label { color: var(--cui-comp-plan-label-text); font-weight: 500; }
+.cui-plan__meta { color: var(--cui-comp-plan-meta-text); font-size: 0.75rem; }

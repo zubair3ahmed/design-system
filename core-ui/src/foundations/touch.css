@@ -1,0 +1,11 @@
+/* ---------- Touch screens: 44px targets ---------- */
+@media (pointer: coarse) {
+  .cui-btn, .cui-btn-group__item, .cui-tab, .cui-tabs--segmented .cui-tab, .cui-nav__item, .cui-field--sm .cui-field__box, .cui-breadcrumbs__crumb, .cui-table__sort, .cui-alert__link { min-height: 44px; }
+  .cui-btn.cui-btn--icon { width: 44px; }
+  .cui-pagination__item { min-width: 44px; height: 44px; }
+  .cui-choice { min-height: 44px; padding-block: var(--cui-sys-space-lg); }
+  .cui-field--sm .cui-field__control { font-size: 1rem; } /* iOS zooms into smaller fields */
+  .cui-alert__close, .cui-card__more, .cui-modal__close, .cui-tag__remove { position: relative; }
+  .cui-alert__close::after, .cui-card__more::after, .cui-modal__close::after { content: ''; position: absolute; inset: -10px; }
+  .cui-tag__remove::after { inset: -14px; }
+}

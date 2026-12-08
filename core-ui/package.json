@@ -1,6 +1,6 @@
 {
   "name": "@core-ui/react",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "description": "Core UI design system: tokens and accessible React components",
   "type": "module",

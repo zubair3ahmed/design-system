@@ -1,0 +1,5 @@
+.cui-status { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--cui-sys-space-lg); min-height: 100dvh; padding: var(--cui-sys-space-3xl); background: var(--cui-comp-status-bg); color: var(--cui-comp-status-text); font: 400 1rem/1.5 var(--cui-sys-font-family-sans); text-align: center; }
+.cui-status__code { font-weight: 600; color: var(--cui-comp-status-code-text); }
+.cui-status__title { font: 600 1.875rem/1.25 var(--cui-sys-font-family-sans); }
+.cui-status__description { max-width: 48ch; color: var(--cui-comp-status-description-text); }
+.cui-status__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--cui-sys-space-md); margin-block-start: var(--cui-sys-space-md); }

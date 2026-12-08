@@ -1,0 +1,1 @@
+.cui-kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; padding: 1px 6px; border: 1px solid var(--cui-comp-kbd-border); border-block-end-width: 2px; border-radius: var(--cui-sys-radius-indicator); background: var(--cui-comp-kbd-bg); color: var(--cui-comp-kbd-text); font: 500 0.75rem/1.4 var(--cui-sys-font-family-sans); }

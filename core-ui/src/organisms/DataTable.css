@@ -1,0 +1,7 @@
+.cui-datatable { display: flex; flex-direction: column; gap: var(--cui-sys-space-lg); width: 100%; min-width: 0; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-datatable > .cui-empty { align-self: center; }
+.cui-datatable__toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--cui-sys-space-lg); }
+.cui-datatable__bulk { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cui-sys-space-lg); padding: var(--cui-sys-space-md) var(--cui-sys-space-lg); border-radius: var(--cui-sys-radius-control); background: var(--cui-comp-datatable-bulk-bg); color: var(--cui-comp-datatable-bulk-text); font-weight: 600; }
+.cui-datatable__clear { min-height: 24px; border-radius: var(--cui-sys-radius-xs); color: var(--cui-comp-datatable-clear-text); font-weight: 600; }
+.cui-datatable__check { width: 48px; }
+.cui-datatable__pages { align-self: flex-end; }

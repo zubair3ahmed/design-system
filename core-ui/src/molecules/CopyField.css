@@ -1,0 +1,7 @@
+.cui-copy { display: flex; flex-direction: column; gap: var(--cui-sys-space-sm); width: 100%; max-width: 480px; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-copy__label { font-weight: 500; color: var(--cui-comp-copy-label-text); }
+.cui-copy__row { display: flex; align-items: center; gap: var(--cui-sys-space-md); }
+.cui-copy__input { flex: 1; min-width: 0; min-height: var(--cui-sys-size-control-sm); padding-inline: var(--cui-sys-space-lg); border: 1px solid var(--cui-comp-copy-input-border); border-radius: var(--cui-sys-radius-control); background: var(--cui-comp-copy-input-bg); color: var(--cui-comp-copy-input-text); font: 400 0.875rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.cui-copy__hint { color: var(--cui-comp-copy-hint-text); }
+.cui-copy__status { color: var(--cui-comp-copy-status-text); }
+.cui-copy__status:empty { position: absolute; }

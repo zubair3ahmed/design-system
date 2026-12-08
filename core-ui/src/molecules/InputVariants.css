@@ -1,0 +1,8 @@
+/* ---------- Password ---------- */
+.cui-field__reveal { flex: none; min-height: 24px; border-radius: var(--cui-sys-radius-xs); font: 600 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-field-reveal-text); }
+
+/* Contain the visually hidden live regions inside their control. */
+.cui-field, .cui-choice, .cui-radio-group, .cui-table-wrap, .cui-drawer__body { position: relative; }
+/* Small tags keep a 24px+ hit area. */
+button.cui-tag__label { position: relative; }
+button.cui-tag__label::after { content: ''; position: absolute; inset: -4px -8px; }

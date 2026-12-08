@@ -1,0 +1,23 @@
+.cui-chart { container-type: inline-size; display: flex; flex-direction: column; gap: var(--cui-sys-space-lg); width: 100%; min-width: 0; margin: 0; font: 400 0.75rem/1.4 var(--cui-sys-font-family-sans); color: var(--cui-comp-chart-text); }
+.cui-chart__header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--cui-sys-space-lg); }
+.cui-chart__title { font: 600 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-chart-title-text); }
+.cui-chart__toggle { min-height: 24px; border-radius: var(--cui-sys-radius-xs); color: var(--cui-comp-chart-toggle-text); font: 600 0.75rem/1.4 var(--cui-sys-font-family-sans); }
+.cui-chart__plot { display: flex; gap: var(--cui-sys-space-md); }
+.cui-chart__axis { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; margin-block-start: var(--cui-sys-space-3xl); font-variant-numeric: tabular-nums; }
+.cui-chart__bars { display: flex; flex: 1; align-items: flex-end; gap: 2px; min-width: 0; margin: 0; padding: var(--cui-sys-space-3xl) 0 0; list-style: none; }
+.cui-chart__column { display: flex; flex: 1; flex-direction: column; gap: var(--cui-sys-space-xs); min-width: 0; text-align: center; }
+.cui-chart__hit { position: relative; display: flex; align-items: flex-end; justify-content: center; border-block-end: 1px solid var(--cui-comp-chart-hit-border); outline-offset: -2px; }
+.cui-chart__hit:focus-visible { outline: 2px solid var(--cui-comp-chart-hit-outline-focus); }
+.cui-chart__bar { position: relative; width: min(24px, 80%); border-radius: 4px 4px 0 0; background: var(--cui-comp-chart-bar-bg); }
+.cui-chart__hit:hover .cui-chart__bar { background: var(--cui-comp-chart-hit-bar-bg-hover); }
+.cui-chart__tip { position: absolute; bottom: calc(100% + 4px); left: 50%; z-index: var(--cui-sys-layer-sticky); translate: -50% 0; padding: 2px var(--cui-sys-space-md); border-radius: var(--cui-sys-radius-indicator); background: var(--cui-comp-chart-tip-bg); color: var(--cui-comp-chart-tip-text); white-space: nowrap; pointer-events: none; }
+.cui-chart__label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cui-sparkline { display: inline-flex; }
+.cui-sparkline__line { stroke: var(--cui-comp-sparkline-line-stroke); }
+.cui-sparkline__dot { fill: var(--cui-comp-sparkline-dot-fill); stroke: var(--cui-comp-sparkline-dot-stroke); }
+/* Narrow: label every other column, ending on the last, with room for two. */
+@container (max-width: 30rem) {
+  .cui-chart__label { width: 200%; margin-inline: -50%; }
+  .cui-chart__column:nth-last-child(even) .cui-chart__label { visibility: hidden; }
+}
+@media (forced-colors: active) { .cui-chart__bar { background: CanvasText; } .cui-sparkline__line, .cui-sparkline__dot { stroke: CanvasText; fill: CanvasText; } .cui-sparkline__line { fill: none; } }

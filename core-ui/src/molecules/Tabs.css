@@ -1,0 +1,18 @@
+/* ---------- Tabs ---------- */
+.cui-tabs__list { display: flex; gap: var(--cui-sys-space-xs); overflow-x: auto; }
+.cui-tabs--underline .cui-tabs__list { box-shadow: inset 0 -2px 0 var(--cui-comp-tabs-underline-list-ring); }
+.cui-tabs--segmented .cui-tabs__list { display: inline-flex; padding: var(--cui-sys-space-xs); border: 1px solid var(--cui-comp-tabs-segmented-list-border); border-radius: var(--cui-sys-radius-md); background: var(--cui-comp-tabs-segmented-list-bg); }
+.cui-tab { display: inline-flex; align-items: center; justify-content: center; gap: var(--cui-sys-space-md); min-height: 44px; padding: var(--cui-sys-space-lg); font: 600 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-tab-text); white-space: nowrap; }
+.cui-tab:focus-visible { outline-offset: -2px; }
+.cui-tab__count { padding: var(--cui-sys-space-xxs) var(--cui-sys-space-md); border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-tab-count-bg); color: var(--cui-comp-tab-count-text); font: 500 0.75rem/1.4 var(--cui-sys-font-family-sans); }
+.cui-tab[aria-selected='true'] .cui-tab__count { background: var(--cui-comp-tab-count-bg-selected); color: var(--cui-comp-tab-count-text-selected); }
+.cui-tabs--underline .cui-tab[aria-selected='true'] { color: var(--cui-comp-tabs-underline-tab-text-selected); box-shadow: inset 0 -2px 0 var(--cui-comp-tabs-underline-tab-ring-selected); }
+.cui-tabs--pill .cui-tab { border-radius: var(--cui-sys-radius-full); }
+.cui-tabs--pill .cui-tab:hover { background: var(--cui-comp-tabs-pill-tab-bg-hover); }
+.cui-tabs--pill .cui-tab[aria-selected='true'] { background: var(--cui-comp-tabs-pill-tab-bg-selected); color: var(--cui-comp-tabs-pill-tab-text-selected); }
+.cui-tabs--pill .cui-tab[aria-selected='true'] .cui-tab__count { background: var(--cui-comp-tabs-pill-tab-count-bg-selected); }
+.cui-tabs--segmented .cui-tab { min-height: 36px; padding-block: var(--cui-sys-space-md); border: 1px solid transparent; border-radius: var(--cui-sys-radius-sm); }
+.cui-tabs--segmented .cui-tab[aria-selected='true'] { background: var(--cui-comp-tabs-segmented-tab-bg-selected); border-color: var(--cui-comp-tabs-segmented-tab-border-selected); color: var(--cui-comp-tabs-segmented-tab-text-selected); }
+.cui-tab:disabled { color: var(--cui-comp-tab-text-disabled); }
+.cui-tabs__panel { padding-block-start: var(--cui-sys-space-xl); font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-tabs-panel-text); }
+.cui-tabs__panel[hidden] { display: none; }

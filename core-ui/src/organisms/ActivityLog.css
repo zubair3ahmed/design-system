@@ -1,0 +1,4 @@
+/* ---------- ActivityLog ---------- */
+.cui-activity { display: flex; flex-direction: column; gap: var(--cui-sys-space-xs); font: 400 0.75rem/1.4 var(--cui-sys-font-family-sans); color: var(--cui-comp-activity-text); }
+.cui-activity li { display: flex; gap: var(--cui-sys-space-md); }
+.cui-activity__time { flex: none; color: var(--cui-comp-activity-time-text); font-variant-numeric: tabular-nums; }

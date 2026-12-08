@@ -1,0 +1,8 @@
+/* ---------- SuggestionChips ---------- */
+.cui-chips { display: flex; flex-direction: column; gap: var(--cui-sys-space-sm); font: 400 0.75rem/1.4 var(--cui-sys-font-family-sans); }
+.cui-chips__label { color: var(--cui-comp-chips-label-text); font: 500 0.75rem/1.4 var(--cui-sys-font-family-sans); }
+.cui-chips__list, .cui-feedback__row, .cui-context { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cui-sys-space-sm); }
+.cui-chip { min-height: 28px; padding: var(--cui-sys-space-xxs) var(--cui-sys-space-lg); border: 1px solid var(--cui-comp-chip-border) !important; border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-chip-bg) !important; font: 500 0.75rem/1.4 var(--cui-sys-font-family-sans) !important; color: var(--cui-comp-chip-text) !important; text-align: start; }
+.cui-chip:hover { background: var(--cui-comp-chip-bg-hover) !important; }
+.cui-chip[aria-pressed='true'] { border-color: var(--cui-comp-chip-border-selected) !important; background: var(--cui-comp-chip-bg-selected) !important; color: var(--cui-comp-chip-text-selected) !important; }
+@media (pointer: coarse) { .cui-chip { min-height: 44px; } }

@@ -1,0 +1,5 @@
+/* ---------- Persona ---------- */
+.cui-persona { display: flex; align-items: center; gap: var(--cui-sys-space-lg); font-family: var(--cui-sys-font-family-sans); }
+.cui-persona__text { display: flex; flex-direction: column; min-width: 0; }
+.cui-persona__name { font-size: 0.875rem; font-weight: 500; color: var(--cui-comp-persona-name-text); }
+.cui-persona__secondary { font-size: 0.875rem; color: var(--cui-comp-persona-secondary-text); }

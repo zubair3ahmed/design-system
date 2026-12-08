@@ -1,0 +1,7 @@
+/* ---------- Stat ---------- */
+.cui-stat { display: flex; flex-direction: column; gap: var(--cui-sys-space-xs); min-width: 160px; padding: var(--cui-sys-space-xl); border: 1px solid var(--cui-comp-stat-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-stat-bg); font-family: var(--cui-sys-font-family-sans); }
+.cui-stat__label { font-size: 0.875rem; font-weight: 500; color: var(--cui-comp-stat-label-text); }
+.cui-stat__value { font-size: 1.875rem; font-weight: 600; line-height: 1.2; color: var(--cui-comp-stat-value-text); font-variant-numeric: tabular-nums; }
+.cui-stat__change { font-size: 0.875rem; font-weight: 500; }
+.cui-stat__change--good { color: var(--cui-comp-stat-change-good-text); }
+.cui-stat__change--bad { color: var(--cui-comp-stat-change-bad-text); }

@@ -1,0 +1,9 @@
+.cui-auth { display: flex; align-items: center; justify-content: center; min-height: 100dvh; padding: var(--cui-sys-space-3xl) var(--cui-sys-space-xl); background: var(--cui-comp-auth-bg); color: var(--cui-comp-auth-text); font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-auth__column { display: flex; flex-direction: column; gap: var(--cui-sys-space-3xl); width: 100%; max-width: 400px; }
+.cui-auth__brand { display: flex; justify-content: center; font-weight: 700; font-size: 1.125rem; }
+.cui-auth__header { display: flex; flex-direction: column; gap: var(--cui-sys-space-xs); text-align: center; }
+.cui-auth__title { font: 600 1.5rem/1.25 var(--cui-sys-font-family-sans); }
+.cui-auth__description { color: var(--cui-comp-auth-description-text); }
+.cui-auth__card { display: flex; flex-direction: column; gap: var(--cui-sys-space-xl); padding: var(--cui-sys-space-3xl); border: 1px solid var(--cui-comp-auth-card-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-auth-card-bg); box-shadow: var(--cui-sys-elevation-sm); }
+.cui-auth__card .cui-field, .cui-auth__card .cui-combobox { max-width: none; }
+.cui-auth__footer { text-align: center; color: var(--cui-comp-auth-footer-text); }

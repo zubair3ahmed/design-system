@@ -1,0 +1,19 @@
+.cui-upload { display: flex; flex-direction: column; gap: var(--cui-sys-space-md); width: 100%; max-width: 480px; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-upload-text); }
+.cui-upload__zone { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--cui-sys-space-xs); padding: var(--cui-sys-space-3xl) var(--cui-sys-space-xl); border: 1px dashed var(--cui-comp-upload-zone-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-upload-zone-bg); color: var(--cui-comp-upload-zone-icon); text-align: center; cursor: pointer; }
+.cui-upload__zone:hover { background: var(--cui-comp-upload-zone-bg-hover); }
+.cui-upload__zone--over { border-color: var(--cui-comp-upload-zone-over-border); background: var(--cui-comp-upload-zone-over-bg); }
+.cui-upload__zone--disabled { background: var(--cui-comp-upload-zone-bg-disabled); cursor: not-allowed; }
+.cui-upload__zone:focus-within { outline: 2px solid var(--cui-comp-upload-zone-outline-focus); outline-offset: 2px; }
+.cui-upload__input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.cui-upload__label { font-weight: 600; color: var(--cui-comp-upload-label-text); }
+.cui-upload__action { color: var(--cui-comp-upload-action-text); }
+.cui-upload__hint { color: var(--cui-comp-upload-hint-text); }
+.cui-upload__meta { color: var(--cui-comp-upload-meta-text); }
+.cui-upload__problem { color: var(--cui-comp-upload-problem-text); }
+.cui-upload__error { color: var(--cui-comp-upload-error-text); }
+.cui-upload__problem:empty { position: absolute; }
+.cui-upload__list { display: flex; flex-direction: column; gap: var(--cui-sys-space-md); margin: 0; padding: 0; list-style: none; }
+.cui-upload__item { display: flex; align-items: flex-start; gap: var(--cui-sys-space-lg); padding: var(--cui-sys-space-lg); border: 1px solid var(--cui-comp-upload-item-border); border-radius: var(--cui-sys-radius-control); }
+.cui-upload__file { display: flex; flex: 1; flex-direction: column; gap: var(--cui-sys-space-xs); min-width: 0; }
+.cui-upload__name { font-weight: 500; overflow-wrap: anywhere; }
+.cui-upload__remove { display: inline-flex; padding: 4px; border-radius: var(--cui-sys-radius-xs); color: var(--cui-comp-upload-remove-icon); }

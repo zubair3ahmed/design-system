@@ -5,7 +5,6 @@ import {
   Radio, RadioGroup, SearchInput, Select, Skeleton, Spinner, Stat, Tab, Table, TableCell, TableHeaderCell, TableRow, TableUserCell,
   TabList, TabPanel, Tabs, Tag, Textarea, Toggle, Tooltip, useConfirm, useToast, type IconName,
 } from '../src';
-import tokens from '../tokens/tokens.json';
 import { guidelines, type Status } from './guidelines';
 
 const noop = () => {};
@@ -48,14 +47,15 @@ export function Overview() {
   return (
     <Page title="Core UI" description="React components and design tokens built from the Core UI Figma file, following Saas UI conventions where they apply.">
       <div className="grid">
-        <Card title="Sample product screen" description="Stats, filters, a selectable table, a drawer and confirmations." footer={<a href="#/dashboard">Open the sample</a>} />
+        <Card title="Example pages" description="Dashboard, settings, billing, sign-in, onboarding and more." footer={<a href="#/analytics">Open the dashboard</a>} />
+        <Card title="Tokens" description="Reference, system and component tiers." footer={<a href="#/colors">Browse tokens</a>} />
         <Card title="Components" description="Actions, forms, feedback, overlays, navigation and data." footer={<a href="#/actions">Browse components</a>} />
         <Card title="Guidelines" description="What is met, what is opt-in and what is left to your app." footer={<a href="#/guidelines">Read the checklist</a>} />
       </div>
       <section className="demo">
         <h2 className="cui-text-lg-semibold">Install</h2>
         <p className="note">The package is private. Build it with npm pack, then install the file in your app.</p>
-        <Code>{`npm install /path/to/core-ui/core-ui-react-0.3.0.tgz`}</Code>
+        <Code>{`npm install /path/to/core-ui/core-ui-react-0.4.0.tgz`}</Code>
         <Code>{`import '@core-ui/react/styles.css';
 import { Button, Input } from '@core-ui/react';`}</Code>
       </section>
@@ -64,30 +64,6 @@ import { Button, Input } from '@core-ui/react';`}</Code>
         <Code>{`<html data-theme="system" data-density="compact" dir="rtl">`}</Code>
         <p className="note">Try all three with the switches at the top of this page.</p>
       </section>
-    </Page>
-  );
-}
-
-export function Colors({ theme }: { theme: 'light' | 'dark' }) {
-  const names = Object.keys(tokens) as Array<keyof typeof tokens>;
-  return (
-    <Page title="Colour" description="Semantic tokens. Use these in product screens, not the raw palette.">
-      {['surface', 'text', 'border', 'icon'].map((group) => (
-        <section key={group} className="demo">
-          <h2 className="cui-text-lg-semibold">{group[0].toUpperCase() + group.slice(1)}</h2>
-          <ul className="swatches">
-            {names
-              .filter((n) => n.startsWith(`${group}/`))
-              .map((n) => (
-                <li key={n}>
-                  <span className="swatch" style={{ background: `var(--${n.replaceAll('/', '-')})` }} />
-                  <code>--{n.replaceAll('/', '-')}</code>
-                  <span className="note">{tokens[n][theme]}</span>
-                </li>
-              ))}
-          </ul>
-        </section>
-      ))}
     </Page>
   );
 }
@@ -113,8 +89,8 @@ export function Foundations() {
         <h2 className="cui-text-lg-semibold">Spacing</h2>
         {SPACE.map((s) => (
           <div key={s} className="measure">
-            <code>--spacing-{s}</code>
-            <span style={{ width: `var(--spacing-${s})` }} />
+            <code>--cui-sys-space-{s}</code>
+            <span style={{ width: `var(--cui-sys-space-${s})` }} />
           </div>
         ))}
       </section>
@@ -122,7 +98,7 @@ export function Foundations() {
         <h2 className="cui-text-lg-semibold">Radius</h2>
         <div className="row">
           {RADIUS.map((r) => (
-            <div key={r} className="box" style={{ borderRadius: `var(--radius-${r})` }}>{r}</div>
+            <div key={r} className="box" style={{ borderRadius: `var(--cui-sys-radius-${r})` }}>{r}</div>
           ))}
         </div>
       </section>
@@ -130,7 +106,7 @@ export function Foundations() {
         <h2 className="cui-text-lg-semibold">Shadows</h2>
         <div className="row">
           {SHADOW.map((s) => (
-            <div key={s} className="box" style={{ boxShadow: `var(--shadow-${s})` }}>{s}</div>
+            <div key={s} className="box" style={{ boxShadow: `var(--cui-sys-elevation-${s})` }}>{s}</div>
           ))}
         </div>
       </section>

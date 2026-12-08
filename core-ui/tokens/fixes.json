@@ -18,6 +18,8 @@
     { "name": "surface/action/success-pressed", "values": { "Light": { "alias": "success/900" }, "Dark": { "alias": "success/900" } }, "reason": "Pressed matched hover." },
     { "name": "surface/action/warning-hover", "values": { "Light": { "alias": "warning/800" }, "Dark": { "alias": "warning/800" } }, "reason": "Follows the surface/warning change." },
     { "name": "input/border-default", "values": { "Light": { "alias": "border/control" }, "Dark": { "alias": "border/control" } }, "reason": "Field boundary was 1.5:1; 3:1 is required." },
+    { "name": "input/border-error", "values": { "Light": { "alias": "border/action/error" }, "Dark": { "alias": "border/action/error" } }, "reason": "The lighter error border was below 3:1." },
+    { "name": "button/surface-danger-default", "values": { "Light": { "alias": "surface/action/error-default" }, "Dark": { "alias": "surface/action/error-default" } }, "reason": "A button is an action, so it follows the action token." },
     { "name": "card/text-body", "values": { "Light": { "alias": "text/neutral-tertiary" }, "Dark": { "alias": "text/neutral-tertiary" } }, "reason": "Matches what the Figma Card actually binds." }
   ],
   "add": [

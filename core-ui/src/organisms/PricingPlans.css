@@ -1,0 +1,11 @@
+.cui-pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--cui-sys-space-xl); width: 100%; margin: 0; padding: 0; list-style: none; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-pricing-text); }
+.cui-pricing__plan { display: flex; flex-direction: column; gap: var(--cui-sys-space-lg); padding: var(--cui-sys-space-3xl); border: 1px solid var(--cui-comp-pricing-plan-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-pricing-plan-bg); }
+.cui-pricing__plan--highlighted { border-color: var(--cui-comp-pricing-plan-highlighted-border); box-shadow: inset 0 0 0 1px var(--cui-comp-pricing-plan-highlighted-ring); }
+.cui-pricing__header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--cui-sys-space-md); }
+.cui-pricing__name { font: 600 1.125rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-pricing__price { color: var(--cui-comp-pricing-price-text); }
+.cui-pricing__price strong { font-size: 1.875rem; line-height: 1.2; color: var(--cui-comp-pricing-price-amount-text); }
+.cui-pricing__description { color: var(--cui-comp-pricing-description-text); }
+.cui-pricing__features { display: flex; flex: 1; flex-direction: column; gap: var(--cui-sys-space-md); margin: 0; padding: 0; list-style: none; }
+.cui-pricing__features li { display: flex; align-items: flex-start; gap: var(--cui-sys-space-md); }
+.cui-pricing__features svg { flex: none; margin-block-start: 2px; color: var(--cui-comp-pricing-features-icon); }

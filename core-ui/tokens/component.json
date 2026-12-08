@@ -1,0 +1,554 @@
+{
+  "$comment": "Tier 3 tokens that have no Figma component variable. Each aliases a system token.",
+  "accordion": {
+    "border": "{sys.color.border-subtle}",
+    "text": "{sys.color.text-default}",
+    "item-border": "{sys.color.border-subtle}",
+    "trigger-bg-hover": "{sys.color.bg-subtle}",
+    "chevron-icon": "{sys.color.icon-muted}",
+    "panel-text": "{sys.color.text-muted}"
+  },
+  "activity": {
+    "text": "{sys.color.text-subtle}",
+    "time-text": "{sys.color.text-muted}"
+  },
+  "agent-status": {
+    "asking-dot-bg": "{sys.color.icon-warning}",
+    "completed-dot-bg": "{sys.color.icon-success}",
+    "dot-bg": "{sys.color.icon-muted}",
+    "escalated-dot-bg": "{sys.color.icon-brand}",
+    "failed-dot-bg": "{sys.color.icon-error}",
+    "label-text": "{sys.color.text-subtle}",
+    "paused-dot-bg": "{sys.color.icon-warning}",
+    "spinner-icon": "{sys.color.icon-brand}",
+    "text": "{sys.color.text-muted}",
+    "waiting-dot-bg": "{sys.color.icon-warning}"
+  },
+  "ai-card": {
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-subtle}",
+    "danger-border": "{sys.color.border-error-strong}",
+    "danger-header-icon": "{sys.color.icon-error}",
+    "facts-dt-text": "{sys.color.text-muted}",
+    "success-border": "{sys.color.border-success}",
+    "success-header-icon": "{sys.color.icon-success}",
+    "text": "{sys.color.text-default}",
+    "text-muted-text": "{sys.color.text-muted}",
+    "warning-border": "{sys.color.border-warning}"
+  },
+  "alert": {
+    "close-icon": "{sys.color.icon-muted}",
+    "error-link-text": "{sys.color.text-error}",
+    "error-title-text": "{sys.color.text-error}",
+    "info-bg": "{sys.color.bg-brand-subtle}",
+    "info-border": "{sys.color.border-brand}",
+    "info-icon": "{sys.color.icon-brand}",
+    "info-link-text": "{sys.color.text-brand}",
+    "info-title-text": "{sys.color.text-brand}",
+    "link-muted-text": "{sys.color.text-muted}",
+    "outline-bg": "{sys.color.bg-default}",
+    "success-link-text": "{sys.color.text-success}",
+    "success-title-text": "{sys.color.text-success}",
+    "warning-link-text": "{sys.color.text-warning}",
+    "warning-title-text": "{sys.color.text-warning}"
+  },
+  "auth": {
+    "bg": "{sys.color.bg-subtle}",
+    "text": "{sys.color.text-default}",
+    "description-text": "{sys.color.text-muted}",
+    "card-border": "{sys.color.border-subtle}",
+    "card-bg": "{sys.color.bg-default}",
+    "footer-text": "{sys.color.text-muted}"
+  },
+  "avatar": {
+    "face-bg": "{sys.color.bg-brand-subtle}",
+    "face-border": "{sys.color.border-subtle}",
+    "face-text": "{sys.color.text-brand}",
+    "status-bg": "{sys.color.bg-success}",
+    "status-ring": "{sys.color.bg-default}"
+  },
+  "avatar-group": {
+    "li-bg": "{sys.color.bg-default}",
+    "li-ring": "{sys.color.bg-default}",
+    "more-border": "{sys.color.border-default}",
+    "more-text": "{sys.color.text-muted}"
+  },
+  "badge": {
+    "solid-brand-bg": "{sys.color.bg-action-brand}",
+    "solid-dot-bg": "{sys.color.icon-on-action}",
+    "solid-error-bg": "{sys.color.bg-error}",
+    "solid-gray-bg": "{sys.color.bg-inverse}",
+    "solid-gray-dot-bg": "{sys.color.text-inverse}",
+    "solid-gray-text": "{sys.color.text-inverse}",
+    "solid-success-bg": "{sys.color.bg-success}",
+    "solid-text": "{sys.color.text-on-action}",
+    "solid-warning-bg": "{sys.color.bg-warning}",
+    "subtle-brand-border": "{sys.color.border-brand}",
+    "subtle-brand-dot-bg": "{sys.color.icon-brand}",
+    "subtle-error-border": "{sys.color.border-error}",
+    "subtle-error-dot-bg": "{sys.color.icon-error}",
+    "subtle-gray-bg": "{sys.color.bg-subtle}",
+    "subtle-gray-border": "{sys.color.border-default}",
+    "subtle-gray-dot-bg": "{sys.color.icon-subtle}",
+    "subtle-gray-text": "{sys.color.text-subtle}",
+    "subtle-success-border": "{sys.color.border-success}",
+    "subtle-success-dot-bg": "{sys.color.icon-success}",
+    "subtle-warning-border": "{sys.color.border-warning}",
+    "subtle-warning-dot-bg": "{sys.color.icon-warning}"
+  },
+  "breadcrumbs": {
+    "a-crumb-bg-hover": "{sys.color.bg-subtle}",
+    "button-crumb-bg-hover": "{sys.color.bg-subtle}",
+    "crumb-text": "{sys.color.text-muted}",
+    "crumb-text-current": "{sys.color.text-brand}",
+    "item-icon": "{sys.color.icon-muted}"
+  },
+  "button": {
+    "bg-disabled": "{sys.color.bg-disabled}",
+    "destructive-bg-pressed": "{sys.color.bg-action-error-pressed}",
+    "primary-bg-pressed": "{sys.color.bg-action-brand-pressed}",
+    "secondary-bg-disabled": "{sys.color.bg-default}",
+    "secondary-bg-pressed": "{sys.color.bg-muted}",
+    "secondary-border-disabled": "{sys.color.border-disabled}",
+    "secondary-text-hover": "{sys.color.text-default}",
+    "tertiary-bg-hover": "{sys.color.bg-subtle}",
+    "tertiary-bg-pressed": "{sys.color.bg-muted}",
+    "tertiary-text": "{sys.color.text-subtle}",
+    "tertiary-text-hover": "{sys.color.text-default}",
+    "text-disabled": "{sys.color.text-disabled}"
+  },
+  "button-group": {
+    "item-bg": "{sys.color.bg-default}",
+    "item-bg-disabled": "{sys.color.bg-disabled}",
+    "item-bg-hover": "{sys.color.bg-subtle}",
+    "item-bg-selected": "{sys.color.bg-brand-subtle}",
+    "item-border": "{sys.color.border-default}",
+    "item-ring-selected": "{sys.color.border-brand}",
+    "item-text": "{sys.color.text-subtle}",
+    "item-text-disabled": "{sys.color.text-disabled}",
+    "item-text-selected": "{sys.color.text-brand}"
+  },
+  "card": {
+    "footer-text": "{sys.color.text-brand}",
+    "more-icon": "{sys.color.icon-muted}",
+    "text": "{sys.color.text-default}"
+  },
+  "chart": {
+    "text": "{sys.color.text-muted}",
+    "title-text": "{sys.color.text-default}",
+    "toggle-text": "{sys.color.text-brand}",
+    "hit-border": "{sys.color.border-default}",
+    "hit-outline-focus": "{sys.color.border-brand}",
+    "bar-bg": "{sys.color.bg-action-brand}",
+    "hit-bar-bg-hover": "{sys.color.bg-action-brand-hover}",
+    "tip-bg": "{sys.color.bg-inverse}",
+    "tip-text": "{sys.color.text-inverse}"
+  },
+  "chip": {
+    "bg": "{sys.color.bg-default}",
+    "bg-hover": "{sys.color.bg-subtle}",
+    "bg-selected": "{sys.color.bg-brand-subtle}",
+    "border": "{sys.color.border-default}",
+    "border-selected": "{sys.color.border-brand}",
+    "text": "{sys.color.text-subtle}",
+    "text-selected": "{sys.color.text-brand}"
+  },
+  "chips": {
+    "label-text": "{sys.color.text-muted}"
+  },
+  "choice": {
+    "dot-bg": "{sys.color.icon-on-action}",
+    "dot-bg-disabled": "{sys.color.icon-disabled}",
+    "error-input-border": "{sys.color.border-error-strong}",
+    "input-bg": "{sys.color.bg-default}",
+    "input-bg-checked": "{sys.color.bg-action-brand}",
+    "input-bg-disabled": "{sys.color.bg-disabled}",
+    "input-bg-indeterminate": "{sys.color.bg-default}",
+    "input-border": "{sys.color.border-control}",
+    "input-border-checked": "{sys.color.bg-action-brand}",
+    "input-border-disabled": "{sys.color.border-disabled}",
+    "input-border-indeterminate": "{sys.color.border-control}",
+    "knob-bg": "{sys.color.text-on-action}",
+    "knob-ring-disabled": "{sys.color.border-disabled}",
+    "label-text": "{sys.color.text-subtle}",
+    "label-text-disabled": "{sys.color.text-disabled}",
+    "mark-icon": "{sys.color.icon-on-action}",
+    "mark-icon-disabled": "{sys.color.icon-disabled}",
+    "supporting-text": "{sys.color.text-muted}",
+    "supporting-text-disabled": "{sys.color.text-disabled}",
+    "toggle-input-bg": "{sys.color.bg-strong}",
+    "toggle-input-bg-checked": "{sys.color.bg-action-brand}",
+    "toggle-input-bg-disabled": "{sys.color.bg-disabled}",
+    "toggle-input-ring": "{sys.color.border-control}",
+    "toggle-input-ring-disabled": "{sys.color.border-disabled}"
+  },
+  "combobox": {
+    "text": "{sys.color.text-default}",
+    "label-text": "{sys.color.text-subtle}",
+    "box-border": "{sys.color.border-control}",
+    "box-bg": "{sys.color.bg-default}",
+    "box-icon": "{sys.color.icon-muted}",
+    "box-border-focus": "{sys.color.border-brand}",
+    "box-border-invalid": "{sys.color.border-error-strong}",
+    "input-text": "{sys.color.text-default}",
+    "input-placeholder-text": "{sys.color.text-placeholder}",
+    "list-border": "{sys.color.border-subtle}",
+    "list-bg": "{sys.color.bg-default}",
+    "option-bg": "{sys.color.bg-subtle}",
+    "option-text-selected": "{sys.color.text-brand}",
+    "option-text-disabled": "{sys.color.text-disabled}",
+    "empty-text": "{sys.color.text-muted}",
+    "hint-text": "{sys.color.text-muted}"
+  },
+  "command": {
+    "backdrop-bg": "{sys.color.bg-scrim}",
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-subtle}",
+    "empty-text": "{sys.color.text-muted}",
+    "group-text": "{sys.color.text-muted}",
+    "input-placeholder-text": "{sys.color.text-placeholder}",
+    "input-text": "{sys.color.text-default}",
+    "item-bg-selected": "{sys.color.bg-brand-subtle}",
+    "item-text": "{sys.color.text-subtle}",
+    "item-text-selected": "{sys.color.text-brand}",
+    "search-border": "{sys.color.border-subtle}",
+    "search-icon": "{sys.color.icon-muted}",
+    "search-ring-focus": "{sys.color.border-brand}",
+    "text": "{sys.color.text-default}"
+  },
+  "composer": {
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-control}",
+    "border-focus": "{sys.color.border-brand}",
+    "input-placeholder-text": "{sys.color.text-placeholder}",
+    "input-text": "{sys.color.text-default}",
+    "ring-focus": "{sys.color.border-brand}"
+  },
+  "context": {
+    "label-text": "{sys.color.text-muted}"
+  },
+  "copilot": {
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-subtle}",
+    "close-icon": "{sys.color.icon-muted}",
+    "footer-border": "{sys.color.border-subtle}",
+    "header-border": "{sys.color.border-subtle}",
+    "text": "{sys.color.text-default}"
+  },
+  "copy": {
+    "label-text": "{sys.color.text-subtle}",
+    "input-border": "{sys.color.border-control}",
+    "input-bg": "{sys.color.bg-subtle}",
+    "input-text": "{sys.color.text-default}",
+    "hint-text": "{sys.color.text-muted}",
+    "status-text": "{sys.color.text-success}"
+  },
+  "dashboard": {
+    "panel-border": "{sys.color.border-subtle}",
+    "panel-bg": "{sys.color.bg-default}",
+    "panel-text": "{sys.color.text-default}"
+  },
+  "datatable": {
+    "bulk-bg": "{sys.color.bg-brand-subtle}",
+    "bulk-text": "{sys.color.text-default}",
+    "clear-text": "{sys.color.text-brand}"
+  },
+  "dl": {
+    "row-border": "{sys.color.border-subtle}",
+    "label-text": "{sys.color.text-muted}",
+    "value-text": "{sys.color.text-default}"
+  },
+  "drawer": {
+    "backdrop-bg": "{sys.color.bg-scrim}",
+    "bg": "{sys.color.bg-default}",
+    "close-icon": "{sys.color.icon-muted}",
+    "footer-border": "{sys.color.border-subtle}",
+    "header-border": "{sys.color.border-subtle}",
+    "text": "{sys.color.text-default}"
+  },
+  "empty": {
+    "body-text": "{sys.color.text-muted}",
+    "error-badge-bg": "{sys.color.bg-error-subtle}",
+    "error-badge-icon": "{sys.color.icon-error}",
+    "no-data-badge-bg": "{sys.color.bg-brand-subtle}",
+    "no-data-badge-icon": "{sys.color.icon-brand}",
+    "no-results-badge-bg": "{sys.color.bg-subtle}",
+    "no-results-badge-icon": "{sys.color.icon-muted}",
+    "title-text": "{sys.color.text-default}"
+  },
+  "field": {
+    "box-border-disabled": "{sys.color.border-disabled}",
+    "box-border-hover": "{sys.color.border-brand}",
+    "box-icon": "{sys.color.icon-muted}",
+    "box-icon-disabled": "{sys.color.icon-disabled}",
+    "box-ring-focus": "{sys.color.border-brand}",
+    "box-ring-invalid": "{sys.color.border-error-strong}",
+    "box-ring-invalid-focus": "{sys.color.border-error-strong}",
+    "box-select-option-bg": "{sys.color.bg-default}",
+    "box-select-option-text": "{sys.color.text-default}",
+    "control-placeholder-text-disabled": "{sys.color.text-disabled}",
+    "control-text-disabled": "{sys.color.text-disabled}",
+    "error-icon-icon": "{sys.color.icon-error}",
+    "error-text": "{sys.color.text-error}",
+    "hint-text": "{sys.color.text-muted}",
+    "hint-text-disabled": "{sys.color.text-disabled}",
+    "label-text-disabled": "{sys.color.text-disabled}",
+    "readonly-box-bg": "{sys.color.bg-subtle}",
+    "reveal-text": "{sys.color.text-brand}"
+  },
+  "focus": {
+    "outline-focus": "{sys.color.border-brand}"
+  },
+  "kbd": {
+    "border": "{sys.color.border-default}",
+    "bg": "{sys.color.bg-subtle}",
+    "text": "{sys.color.text-subtle}"
+  },
+  "link": {
+    "text": "{sys.color.text-brand}",
+    "muted-text": "{sys.color.text-muted}"
+  },
+  "loading": {
+    "icon": "{sys.color.icon-brand}"
+  },
+  "menu": {
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-subtle}",
+    "divider-bg": "{sys.color.border-subtle}",
+    "item-bg-checked": "{sys.color.bg-brand-subtle}",
+    "item-bg-hover": "{sys.color.bg-subtle}",
+    "item-destructive-text": "{sys.color.text-error}",
+    "item-text": "{sys.color.text-subtle}",
+    "item-text-checked": "{sys.color.text-brand}",
+    "item-text-disabled": "{sys.color.text-disabled}",
+    "shortcut-text": "{sys.color.text-muted}"
+  },
+  "message": {
+    "cursor-bg": "{sys.color.text-default}",
+    "text": "{sys.color.text-default}",
+    "user-content-bg": "{sys.color.bg-brand-subtle}"
+  },
+  "modal": {
+    "backdrop-bg": "{sys.color.bg-scrim}",
+    "bg": "{sys.color.bg-default}",
+    "body-text": "{sys.color.text-muted}",
+    "brand-badge-bg": "{sys.color.bg-brand-subtle}",
+    "brand-badge-icon": "{sys.color.icon-brand}",
+    "close-icon": "{sys.color.icon-muted}",
+    "error-badge-bg": "{sys.color.bg-error-subtle}",
+    "error-badge-icon": "{sys.color.icon-error}",
+    "text": "{sys.color.text-default}",
+    "warning-badge-bg": "{sys.color.bg-warning-subtle}",
+    "warning-badge-icon": "{sys.color.icon-warning}"
+  },
+  "nav": {
+    "count-bg": "{sys.color.bg-muted}",
+    "item-bg-current": "{sys.color.bg-brand-subtle}",
+    "item-bg-hover": "{sys.color.bg-subtle}",
+    "item-count-bg-current": "{sys.color.bg-default}",
+    "item-text": "{sys.color.text-subtle}",
+    "item-text-current": "{sys.color.text-brand}",
+    "item-text-disabled": "{sys.color.text-disabled}"
+  },
+  "notifications": {
+    "text": "{sys.color.text-default}",
+    "header-text": "{sys.color.text-muted}",
+    "list-border": "{sys.color.border-subtle}",
+    "item-border": "{sys.color.border-subtle}",
+    "item-unread-dot-bg": "{sys.color.bg-action-brand}",
+    "body-text": "{sys.color.text-muted}",
+    "time-text": "{sys.color.text-muted}"
+  },
+  "page": {
+    "description-text": "{sys.color.text-muted}"
+  },
+  "pagination": {
+    "button-item-bg-current": "{sys.color.bg-brand-subtle}",
+    "button-item-bg-hover": "{sys.color.bg-subtle}",
+    "button-item-text-current": "{sys.color.text-brand}",
+    "button-item-text-disabled": "{sys.color.text-disabled}",
+    "item-text": "{sys.color.text-muted}"
+  },
+  "persona": {
+    "name-text": "{sys.color.text-default}",
+    "secondary-text": "{sys.color.text-muted}"
+  },
+  "plan": {
+    "label-text": "{sys.color.text-default}",
+    "marker-border": "{sys.color.border-control}",
+    "marker-icon": "{sys.color.icon-muted}",
+    "meta-text": "{sys.color.text-muted}",
+    "step-active-marker-icon": "{sys.color.icon-brand}",
+    "step-done-marker-border": "{sys.color.icon-success}",
+    "step-done-marker-icon": "{sys.color.icon-success}",
+    "step-failed-marker-border": "{sys.color.icon-error}",
+    "step-failed-marker-icon": "{sys.color.icon-error}",
+    "step-waiting-marker-border": "{sys.color.icon-warning}",
+    "step-waiting-marker-icon": "{sys.color.icon-warning}"
+  },
+  "pricing": {
+    "text": "{sys.color.text-default}",
+    "plan-border": "{sys.color.border-subtle}",
+    "plan-bg": "{sys.color.bg-default}",
+    "plan-highlighted-border": "{sys.color.border-brand}",
+    "plan-highlighted-ring": "{sys.color.border-brand}",
+    "price-text": "{sys.color.text-muted}",
+    "price-amount-text": "{sys.color.text-default}",
+    "description-text": "{sys.color.text-muted}",
+    "features-icon": "{sys.color.icon-success}"
+  },
+  "progress": {
+    "error-fill-bg": "{sys.color.bg-error}",
+    "fill-bg": "{sys.color.bg-action-brand}",
+    "success-fill-bg": "{sys.color.bg-success}",
+    "track-bg": "{sys.color.bg-strong}",
+    "value-text": "{sys.color.text-subtle}",
+    "warning-fill-bg": "{sys.color.bg-warning}"
+  },
+  "radio-group": {
+    "legend-text": "{sys.color.text-default}"
+  },
+  "required": {
+    "text": "{sys.color.text-error}"
+  },
+  "separator": {
+    "bg": "{sys.color.border-subtle}"
+  },
+  "settings": {
+    "text": "{sys.color.text-default}",
+    "description-text": "{sys.color.text-muted}",
+    "panel-border": "{sys.color.border-subtle}",
+    "panel-bg": "{sys.color.bg-default}",
+    "footer-border": "{sys.color.border-subtle}"
+  },
+  "shell": {
+    "aside-border": "{sys.color.border-subtle}",
+    "bg": "{sys.color.bg-default}",
+    "header-border": "{sys.color.border-subtle}",
+    "sidebar-border": "{sys.color.border-subtle}",
+    "text": "{sys.color.text-default}"
+  },
+  "skeleton": {
+    "bg": "{sys.color.bg-muted}"
+  },
+  "skip": {
+    "bg": "{sys.color.bg-action-brand}",
+    "text": "{sys.color.text-on-action}"
+  },
+  "slider": {
+    "label-text": "{sys.color.text-subtle}",
+    "value-text": "{sys.color.text-default}",
+    "input-accent-color": "{sys.color.bg-action-brand}",
+    "hint-text": "{sys.color.text-muted}"
+  },
+  "sources": {
+    "summary-text": "{sys.color.text-brand}",
+    "text": "{sys.color.text-subtle}"
+  },
+  "sparkline": {
+    "line-stroke": "{sys.color.border-brand}",
+    "dot-fill": "{sys.color.bg-action-brand}",
+    "dot-stroke": "{sys.color.bg-default}"
+  },
+  "stat": {
+    "bg": "{sys.color.bg-default}",
+    "border": "{sys.color.border-subtle}",
+    "change-bad-text": "{sys.color.text-error}",
+    "change-good-text": "{sys.color.text-success}",
+    "label-text": "{sys.color.text-muted}",
+    "value-text": "{sys.color.text-default}"
+  },
+  "status": {
+    "bg": "{sys.color.bg-default}",
+    "text": "{sys.color.text-default}",
+    "code-text": "{sys.color.text-brand}",
+    "description-text": "{sys.color.text-muted}"
+  },
+  "stepper": {
+    "step-border": "{sys.color.border-subtle}",
+    "step-text": "{sys.color.text-muted}",
+    "step-done-border": "{sys.color.border-brand}",
+    "step-border-current": "{sys.color.border-brand}",
+    "marker-border": "{sys.color.border-control}",
+    "step-done-marker-border": "{sys.color.bg-action-brand}",
+    "step-done-marker-bg": "{sys.color.bg-action-brand}",
+    "step-done-marker-text": "{sys.color.text-on-action}",
+    "step-marker-border-current": "{sys.color.border-brand}",
+    "step-marker-text-current": "{sys.color.text-brand}",
+    "label-text": "{sys.color.text-default}"
+  },
+  "tab": {
+    "count-bg": "{sys.color.bg-subtle}",
+    "count-bg-selected": "{sys.color.bg-brand-subtle}",
+    "count-text": "{sys.color.text-subtle}",
+    "count-text-selected": "{sys.color.text-brand}",
+    "text": "{sys.color.text-muted}",
+    "text-disabled": "{sys.color.text-disabled}"
+  },
+  "table": {
+    "bg": "{sys.color.bg-default}",
+    "supporting-text": "{sys.color.text-muted}",
+    "tbody-row-td-bg-selected": "{sys.color.bg-brand-subtle}",
+    "tbody-tr-td-bg-hover": "{sys.color.bg-subtle}",
+    "td-border": "{sys.color.border-subtle}",
+    "text": "{sys.color.text-default}",
+    "th-bg": "{sys.color.bg-subtle}",
+    "th-border": "{sys.color.border-subtle}",
+    "th-text": "{sys.color.text-muted}"
+  },
+  "tabs": {
+    "panel-text": "{sys.color.text-default}",
+    "pill-tab-bg-hover": "{sys.color.bg-subtle}",
+    "pill-tab-bg-selected": "{sys.color.bg-brand-subtle}",
+    "pill-tab-count-bg-selected": "{sys.color.bg-default}",
+    "pill-tab-text-selected": "{sys.color.text-default}",
+    "segmented-list-bg": "{sys.color.bg-subtle}",
+    "segmented-list-border": "{sys.color.border-subtle}",
+    "segmented-tab-bg-selected": "{sys.color.bg-default}",
+    "segmented-tab-border-selected": "{sys.color.border-subtle}",
+    "segmented-tab-text-selected": "{sys.color.text-default}",
+    "underline-list-ring": "{sys.color.border-subtle}",
+    "underline-tab-ring-selected": "{sys.color.bg-action-brand}",
+    "underline-tab-text-selected": "{sys.color.text-brand}"
+  },
+  "tag": {
+    "bg": "{sys.color.bg-default}",
+    "bg-disabled": "{sys.color.bg-disabled}",
+    "bg-selected": "{sys.color.bg-brand-subtle}",
+    "border": "{sys.color.border-default}",
+    "border-disabled": "{sys.color.border-disabled}",
+    "border-selected": "{sys.color.border-brand}",
+    "interactive-bg-hover": "{sys.color.bg-subtle}",
+    "interactive-text-hover": "{sys.color.text-default}",
+    "text": "{sys.color.text-subtle}",
+    "text-disabled": "{sys.color.text-disabled}",
+    "text-selected": "{sys.color.text-brand}"
+  },
+  "tooltip": {
+    "dark-bg": "{sys.color.bg-inverse}",
+    "dark-text": "{sys.color.text-inverse}",
+    "light-bg": "{sys.color.bg-default}",
+    "light-border": "{sys.color.border-subtle}",
+    "light-text": "{sys.color.text-muted}",
+    "light-title-text": "{sys.color.text-default}"
+  },
+  "upload": {
+    "text": "{sys.color.text-default}",
+    "zone-border": "{sys.color.border-control}",
+    "zone-bg": "{sys.color.bg-default}",
+    "zone-icon": "{sys.color.icon-muted}",
+    "zone-bg-hover": "{sys.color.bg-subtle}",
+    "zone-over-border": "{sys.color.border-brand}",
+    "zone-over-bg": "{sys.color.bg-brand-subtle}",
+    "zone-bg-disabled": "{sys.color.bg-disabled}",
+    "zone-outline-focus": "{sys.color.border-brand}",
+    "label-text": "{sys.color.text-default}",
+    "action-text": "{sys.color.text-brand}",
+    "hint-text": "{sys.color.text-muted}",
+    "meta-text": "{sys.color.text-muted}",
+    "problem-text": "{sys.color.text-error}",
+    "error-text": "{sys.color.text-error}",
+    "item-border": "{sys.color.border-subtle}",
+    "remove-icon": "{sys.color.icon-muted}"
+  }
+}

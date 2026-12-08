@@ -1,0 +1,9 @@
+/* ---------- Breadcrumbs ---------- */
+.cui-breadcrumbs__list { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cui-sys-space-md); }
+.cui-breadcrumbs__item { display: flex; align-items: center; gap: var(--cui-sys-space-md); }
+.cui-breadcrumbs__item > svg { width: 16px; height: 16px; color: var(--cui-comp-breadcrumbs-item-icon); }
+.cui-breadcrumbs__item:last-child > svg { display: none; }
+.cui-breadcrumbs__crumb { display: inline-flex; align-items: center; min-height: 28px; padding: var(--cui-sys-space-xs) var(--cui-sys-space-md); border-radius: var(--cui-sys-radius-sm); font: 500 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-breadcrumbs-crumb-text); }
+a.cui-breadcrumbs__crumb:hover { background: var(--cui-comp-breadcrumbs-a-crumb-bg-hover); }
+button.cui-breadcrumbs__crumb:hover { background: var(--cui-comp-breadcrumbs-button-crumb-bg-hover); }
+.cui-breadcrumbs__crumb[aria-current='page'] { font-weight: 600; color: var(--cui-comp-breadcrumbs-crumb-text-current); }

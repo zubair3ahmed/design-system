@@ -1,0 +1,7 @@
+.cui-settings { display: flex; flex-wrap: wrap; gap: var(--cui-sys-space-xl) var(--cui-sys-space-4xl); width: 100%; margin: 0; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-settings-text); }
+.cui-settings__intro { display: flex; flex: 1 1 200px; flex-direction: column; gap: var(--cui-sys-space-xs); max-width: 320px; }
+.cui-settings__title { font: 600 1rem/1.5 var(--cui-sys-font-family-sans); }
+.cui-settings__description { color: var(--cui-comp-settings-description-text); }
+.cui-settings__panel { flex: 3 1 320px; min-width: 0; border: 1px solid var(--cui-comp-settings-panel-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-settings-panel-bg); }
+.cui-settings__fields { display: flex; flex-direction: column; gap: var(--cui-sys-space-xl); padding: var(--cui-sys-space-2xl); }
+.cui-settings__footer { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--cui-sys-space-md); padding: var(--cui-sys-space-lg) var(--cui-sys-space-2xl); border-block-start: 1px solid var(--cui-comp-settings-footer-border); }

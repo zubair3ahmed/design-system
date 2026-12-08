@@ -1,0 +1,9 @@
+/* ---------- Windows high contrast: states that rely on fills need an outline ---------- */
+@media (forced-colors: active) {
+  .cui-btn-group__item[aria-pressed='true'], .cui-tag--selected, .cui-pagination__item[aria-current='page'], .cui-nav__item[aria-current='page'], .cui-menu__item[aria-checked='true'], .cui-tabs--pill .cui-tab[aria-selected='true'], .cui-tabs--segmented .cui-tab[aria-selected='true'], .cui-table__row--selected { outline: 2px solid Highlight; outline-offset: -2px; }
+  .cui-tabs--underline .cui-tab[aria-selected='true'] { border-block-end: 2px solid Highlight; }
+  .cui-progress__track { border: 1px solid CanvasText; }
+  .cui-progress__fill, .cui-avatar__status { forced-color-adjust: none; background: Highlight; }
+  .cui-skeleton { border: 1px solid GrayText; }
+  [class^='cui-']:focus-visible { outline: 3px solid CanvasText !important; outline-offset: 2px !important; }
+}

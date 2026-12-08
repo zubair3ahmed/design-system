@@ -1,0 +1,38 @@
+/* ---------- Tooltip ---------- */
+.cui-tooltip-anchor { position: relative; display: inline-flex; }
+.cui-tooltip {
+  position: absolute;
+  z-index: var(--cui-sys-layer-sticky);
+  display: flex;
+  flex-direction: column;
+  gap: var(--cui-sys-space-xs);
+  width: max-content;
+  max-width: 260px;
+  padding: var(--cui-sys-space-lg);
+  border: 1px solid transparent;
+  border-radius: var(--cui-sys-radius-md);
+  box-shadow: var(--cui-sys-elevation-lg);
+  font: 400 0.75rem/1.4 var(--cui-sys-font-family-sans);
+  text-align: start;
+}
+.cui-tooltip:not(.cui-tooltip--open) { display: none; }
+.cui-tooltip--open { animation: cui-fade 120ms; }
+@keyframes cui-fade { from { opacity: 0; } }
+.cui-tooltip--dark { background: var(--cui-comp-tooltip-dark-bg); color: var(--cui-comp-tooltip-dark-text); --_tip-bg: var(--cui-comp-tooltip-dark-bg); }
+.cui-tooltip--light { background: var(--cui-comp-tooltip-light-bg); border-color: var(--cui-comp-tooltip-light-border); color: var(--cui-comp-tooltip-light-text); --_tip-bg: var(--cui-comp-tooltip-light-bg); }
+.cui-tooltip__title { font-weight: 600; }
+.cui-tooltip--light .cui-tooltip__title { color: var(--cui-comp-tooltip-light-title-text); }
+.cui-tooltip::before { content: ''; position: absolute; width: 10px; height: 10px; background: var(--_tip-bg); transform: rotate(45deg); }
+.cui-tooltip::after { content: ''; position: absolute; } /* bridges the gap so the pointer can reach the tooltip */
+.cui-tooltip--top { bottom: calc(100% + 10px); left: 50%; translate: calc(-50% + var(--_shift, 0px)) 0; }
+.cui-tooltip--top::before { bottom: -5px; left: calc(50% - 5px - var(--_shift, 0px)); }
+.cui-tooltip--top::after { top: 100%; left: 0; right: 0; height: 11px; }
+.cui-tooltip--bottom { top: calc(100% + 10px); left: 50%; translate: calc(-50% + var(--_shift, 0px)) 0; }
+.cui-tooltip--bottom::before { top: -5px; left: calc(50% - 5px - var(--_shift, 0px)); }
+.cui-tooltip--bottom::after { bottom: 100%; left: 0; right: 0; height: 11px; }
+.cui-tooltip--left { right: calc(100% + 10px); top: 50%; translate: 0 -50%; }
+.cui-tooltip--left::before { right: -5px; top: calc(50% - 5px); }
+.cui-tooltip--left::after { left: 100%; top: 0; bottom: 0; width: 11px; }
+.cui-tooltip--right { left: calc(100% + 10px); top: 50%; translate: 0 -50%; }
+.cui-tooltip--right::before { left: -5px; top: calc(50% - 5px); }
+.cui-tooltip--right::after { right: 100%; top: 0; bottom: 0; width: 11px; }

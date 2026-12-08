@@ -1,0 +1,16 @@
+/* ---------- Command palette ---------- */
+.cui-command { width: min(560px, calc(100vw - 32px)); max-height: min(420px, calc(100dvh - 96px)); margin-block-start: 64px; padding: 0; border: 1px solid var(--cui-comp-command-border); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-command-bg); color: var(--cui-comp-command-text); box-shadow: var(--cui-sys-elevation-2xl); font-family: var(--cui-sys-font-family-sans); }
+.cui-command[open] { display: flex; flex-direction: column; }
+.cui-command::backdrop { background: var(--cui-comp-command-backdrop-bg); }
+.cui-command__search { display: flex; flex: none; align-items: center; gap: var(--cui-sys-space-lg); padding-inline: var(--cui-sys-space-xl); border-block-end: 1px solid var(--cui-comp-command-search-border); color: var(--cui-comp-command-search-icon); }
+.cui-command__input { flex: 1; min-width: 0; height: 52px; border: 0; background: transparent; color: var(--cui-comp-command-input-text); font: 400 1rem/1.5 var(--cui-sys-font-family-sans); outline: none; }
+.cui-command__input:focus-visible { outline: none; }
+.cui-command__search:focus-within { box-shadow: inset 0 -2px 0 var(--cui-comp-command-search-ring-focus); }
+.cui-command__input::placeholder { color: var(--cui-comp-command-input-placeholder-text); }
+.cui-command__list { overflow-y: auto; padding: var(--cui-sys-space-xs); }
+.cui-command__group { padding: var(--cui-sys-space-md) var(--cui-sys-space-lg) var(--cui-sys-space-xs); font: 600 0.75rem/1.4 var(--cui-sys-font-family-sans); color: var(--cui-comp-command-group-text); }
+.cui-command__item { display: flex; align-items: center; gap: var(--cui-sys-space-lg); min-height: 40px; padding-inline: var(--cui-sys-space-lg); border-radius: var(--cui-sys-radius-indicator); font: 500 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-command-item-text); cursor: pointer; }
+.cui-command__item[aria-selected='true'] { background: var(--cui-comp-command-item-bg-selected); color: var(--cui-comp-command-item-text-selected); }
+.cui-command__label { flex: 1; min-width: 0; }
+.cui-command__empty { padding: var(--cui-sys-space-3xl); text-align: center; font-size: 0.875rem; color: var(--cui-comp-command-empty-text); }
+@media (forced-colors: active) { .cui-command__item[aria-selected='true'] { outline: 2px solid Highlight; outline-offset: -2px; } }

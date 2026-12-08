@@ -1,0 +1,16 @@
+/* ---------- Modal ---------- */
+.cui-modal { width: min(440px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 0; border-radius: var(--cui-sys-radius-2xl); background: var(--cui-comp-modal-bg); color: var(--cui-comp-modal-text); box-shadow: var(--cui-sys-elevation-2xl); font-family: var(--cui-sys-font-family-sans); }
+.cui-modal::backdrop { background: var(--cui-comp-modal-backdrop-bg); }
+.cui-modal__header { display: flex; align-items: flex-start; gap: var(--cui-sys-space-xl); padding: var(--cui-sys-space-3xl); }
+.cui-modal__badge { display: flex; flex: none; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: var(--cui-sys-radius-full); }
+.cui-modal__badge svg { width: 24px; height: 24px; }
+.cui-modal--brand .cui-modal__badge { background: var(--cui-comp-modal-brand-badge-bg); color: var(--cui-comp-modal-brand-badge-icon); }
+.cui-modal--warning .cui-modal__badge { background: var(--cui-comp-modal-warning-badge-bg); color: var(--cui-comp-modal-warning-badge-icon); }
+.cui-modal--error .cui-modal__badge { background: var(--cui-comp-modal-error-badge-bg); color: var(--cui-comp-modal-error-badge-icon); }
+.cui-modal__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--cui-sys-space-xs); }
+.cui-modal__title { font: 600 1.125rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-modal__body { font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-modal-body-text); }
+.cui-modal__close { display: inline-flex; padding: 4px; margin: -4px; border-radius: var(--cui-sys-radius-xs); color: var(--cui-comp-modal-close-icon); }
+.cui-modal__footer { flex-wrap: wrap; display: flex; gap: var(--cui-sys-space-lg); padding: var(--cui-sys-space-4xl) var(--cui-sys-space-3xl) var(--cui-sys-space-3xl); }
+.cui-modal__footer > * { flex: 1 1 140px; }
+:root:has(.cui-modal[open]) { overflow: hidden; }

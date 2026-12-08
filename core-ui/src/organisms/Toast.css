@@ -1,0 +1,4 @@
+/* ---------- Toast ---------- */
+.cui-toasts { position: fixed; z-index: var(--cui-sys-layer-toast); inset-block-end: var(--cui-sys-space-xl); inset-inline-end: var(--cui-sys-space-xl); display: flex; flex-direction: column; gap: var(--cui-sys-space-md); width: min(400px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow-y: auto; }
+.cui-toasts:empty { pointer-events: none; }
+.cui-toast.cui-alert { flex: none; box-shadow: var(--cui-sys-elevation-lg); }

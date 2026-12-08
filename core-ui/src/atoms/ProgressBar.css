@@ -1,0 +1,8 @@
+/* ---------- Progress bar ---------- */
+.cui-progress { display: flex; align-items: center; gap: var(--cui-sys-space-lg); width: 100%; }
+.cui-progress__track { flex: 1; height: 8px; overflow: hidden; border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-progress-track-bg); }
+.cui-progress__fill { display: block; height: 100%; border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-progress-fill-bg); }
+.cui-progress--success .cui-progress__fill { background: var(--cui-comp-progress-success-fill-bg); }
+.cui-progress--warning .cui-progress__fill { background: var(--cui-comp-progress-warning-fill-bg); }
+.cui-progress--error .cui-progress__fill { background: var(--cui-comp-progress-error-fill-bg); }
+.cui-progress__value { font: 500 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-progress-value-text); }

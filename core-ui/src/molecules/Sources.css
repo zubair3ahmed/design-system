@@ -1,0 +1,5 @@
+/* ---------- Sources ---------- */
+.cui-sources { font: 400 0.75rem/1.4 var(--cui-sys-font-family-sans); color: var(--cui-comp-sources-text); }
+.cui-sources__summary { min-height: 24px; align-content: center; cursor: pointer; font-weight: 600; color: var(--cui-comp-sources-summary-text); }
+.cui-sources__body { display: flex; flex-direction: column; gap: var(--cui-sys-space-sm); padding-block-start: var(--cui-sys-space-sm); }
+.cui-sources__list { margin: 0; padding-inline-start: var(--cui-sys-space-xl) !important; list-style: disc !important; }

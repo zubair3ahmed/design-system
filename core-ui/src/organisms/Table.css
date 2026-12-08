@@ -1,0 +1,22 @@
+/* ---------- Table ---------- */
+.cui-table-wrap { width: 100%; overflow-x: auto; }
+.cui-table { width: 100%; border-collapse: collapse; background: var(--cui-comp-table-bg); color: var(--cui-comp-table-text); font: 500 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-table__caption { text-align: start; padding-block-end: var(--cui-sys-space-lg); font-weight: 600; }
+.cui-table__th { padding: var(--cui-sys-space-xl) var(--cui-sys-space-3xl); border-block-end: 1px solid var(--cui-comp-table-th-border); text-align: start; vertical-align: middle; }
+.cui-table__td { padding: var(--cui-sys-space-xl) var(--cui-sys-space-3xl); border-block-end: 1px solid var(--cui-comp-table-td-border); text-align: start; vertical-align: middle; }
+.cui-table__th { background: var(--cui-comp-table-th-bg); color: var(--cui-comp-table-th-text); font: 600 0.75rem/1.4 var(--cui-sys-font-family-sans); }
+.cui-table__th--end, .cui-table__td--end { text-align: end; }
+.cui-table__sort { min-height: 24px; display: inline-flex; align-items: center; gap: var(--cui-sys-space-xs); font-weight: 600; border-radius: var(--cui-sys-radius-xs); }
+.cui-table__sort svg { width: 14px; height: 14px; }
+.cui-table__th[aria-sort='none'] .cui-table__sort svg { opacity: 0.4; }
+.cui-table__th[aria-sort='ascending'] .cui-table__sort svg { transform: rotate(180deg); }
+.cui-table__user { display: flex; align-items: center; gap: var(--cui-sys-space-lg); }
+.cui-table__user-text { display: flex; flex-direction: column; gap: var(--cui-sys-space-xxs); }
+.cui-table__supporting { font-weight: 400; color: var(--cui-comp-table-supporting-text); }
+
+/* ---------- Table states ---------- */
+.cui-table-wrap--sticky { overflow: auto; }
+.cui-table-wrap--sticky .cui-table__th { position: sticky; top: 0; z-index: var(--cui-sys-layer-raised); }
+.cui-table tbody tr:hover > .cui-table__td { background: var(--cui-comp-table-tbody-tr-td-bg-hover); }
+.cui-table tbody .cui-table__row--selected > .cui-table__td { background: var(--cui-comp-table-tbody-row-td-bg-selected); }
+.cui-table__td--numeric { font-variant-numeric: tabular-nums; }

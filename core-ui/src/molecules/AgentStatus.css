@@ -1,0 +1,11 @@
+/* ---------- AgentStatus ---------- */
+.cui-agent-status { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cui-sys-space-sm); font: 500 0.75rem/1.4 var(--cui-sys-font-family-sans); color: var(--cui-comp-agent-status-text); }
+.cui-agent-status .cui-spinner { width: 12px; height: 12px; color: var(--cui-comp-agent-status-spinner-icon); }
+.cui-agent-status__dot { width: 8px; height: 8px; border-radius: var(--cui-sys-radius-full); background: var(--cui-comp-agent-status-dot-bg); }
+.cui-agent-status--completed .cui-agent-status__dot { background: var(--cui-comp-agent-status-completed-dot-bg); }
+.cui-agent-status--waiting .cui-agent-status__dot { background: var(--cui-comp-agent-status-waiting-dot-bg); }
+.cui-agent-status--asking .cui-agent-status__dot { background: var(--cui-comp-agent-status-asking-dot-bg); }
+.cui-agent-status--paused .cui-agent-status__dot { background: var(--cui-comp-agent-status-paused-dot-bg); }
+.cui-agent-status--failed .cui-agent-status__dot { background: var(--cui-comp-agent-status-failed-dot-bg); }
+.cui-agent-status--escalated .cui-agent-status__dot { background: var(--cui-comp-agent-status-escalated-dot-bg); }
+.cui-agent-status__label { color: var(--cui-comp-agent-status-label-text); }

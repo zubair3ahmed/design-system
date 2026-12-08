@@ -1,0 +1,6 @@
+.cui-slider { display: flex; flex-direction: column; gap: var(--cui-sys-space-sm); width: 100%; max-width: 320px; font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); }
+.cui-slider__header { display: flex; justify-content: space-between; gap: var(--cui-sys-space-lg); }
+.cui-slider__label { font-weight: 500; color: var(--cui-comp-slider-label-text); }
+.cui-slider__value { color: var(--cui-comp-slider-value-text); font-variant-numeric: tabular-nums; }
+.cui-slider__input { width: 100%; min-height: 24px; margin: 0; accent-color: var(--cui-comp-slider-input-accent-color); }
+.cui-slider__hint { color: var(--cui-comp-slider-hint-text); }

@@ -1,0 +1,6 @@
+/* ---------- Messages ---------- */
+.cui-message { display: flex; align-items: flex-start; gap: var(--cui-sys-space-md); font: 400 0.875rem/1.45 var(--cui-sys-font-family-sans); color: var(--cui-comp-message-text); }
+.cui-message__content { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cui-message--user { justify-content: flex-end; }
+.cui-message--user .cui-message__content { max-width: 85%; padding: var(--cui-sys-space-md) var(--cui-sys-space-lg); border-radius: var(--cui-sys-radius-panel); background: var(--cui-comp-message-user-content-bg); }
+.cui-message__cursor { display: inline-block; width: 2px; height: 1em; margin-inline-start: 2px; vertical-align: text-bottom; background: var(--cui-comp-message-cursor-bg); animation: cui-pulse 1s steps(2) infinite; }
