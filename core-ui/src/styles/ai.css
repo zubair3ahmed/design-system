@@ -1,0 +1,83 @@
+/* ---------- Assistant panel ---------- */
+.cui-copilot { display: flex; flex-direction: column; min-height: 0; height: 100%; border: 1px solid var(--border-secondary); border-radius: var(--radius-panel); background: var(--surface-primary); color: var(--text-body-primary); font: 400 0.875rem/1.45 var(--font-sans); }
+.cui-copilot__header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--spacing-lg); padding: var(--spacing-lg) var(--spacing-xl); border-block-end: 1px solid var(--border-secondary); }
+.cui-copilot__titles { display: flex; flex-direction: column; gap: var(--spacing-xxs); min-width: 0; }
+.cui-copilot__title { font: 600 1rem/1.5 var(--font-sans); }
+.cui-copilot__close { display: inline-flex; padding: 4px; border-radius: var(--radius-xs); color: var(--icon-neutral-tertiary); }
+.cui-copilot__body { position: relative; display: flex; flex: 1; flex-direction: column; gap: var(--spacing-xl); min-height: 0; overflow-y: auto; padding: var(--spacing-xl); }
+.cui-copilot__body:focus-visible { outline-offset: -2px; }
+.cui-copilot__body > * { flex: none; }
+.cui-copilot__footer { display: flex; flex-direction: column; gap: var(--spacing-md); padding: var(--spacing-lg) var(--spacing-xl); border-block-start: 1px solid var(--border-secondary); }
+
+/* ---------- Status, plan, log ---------- */
+.cui-agent-status { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-sm); font: 500 0.75rem/1.4 var(--font-sans); color: var(--text-neutral-tertiary); }
+.cui-agent-status .cui-spinner { width: 12px; height: 12px; color: var(--icon-action-primary); }
+.cui-agent-status__dot { width: 8px; height: 8px; border-radius: var(--radius-full); background: var(--icon-neutral-tertiary); }
+.cui-agent-status--completed .cui-agent-status__dot { background: var(--icon-success); }
+.cui-agent-status--waiting .cui-agent-status__dot, .cui-agent-status--asking .cui-agent-status__dot, .cui-agent-status--paused .cui-agent-status__dot { background: var(--icon-warning); }
+.cui-agent-status--failed .cui-agent-status__dot { background: var(--icon-error); }
+.cui-agent-status--escalated .cui-agent-status__dot { background: var(--icon-action-primary); }
+.cui-agent-status__label { color: var(--text-body-secondary); }
+
+.cui-plan { display: flex; flex-direction: column; gap: var(--spacing-lg); font: 400 0.875rem/1.45 var(--font-sans); }
+.cui-plan__step { display: flex; align-items: flex-start; gap: var(--spacing-md); }
+.cui-plan__marker { display: flex; flex: none; align-items: center; justify-content: center; width: 20px; height: 20px; border: 1px solid var(--border-control); border-radius: var(--radius-full); color: var(--icon-neutral-tertiary); }
+.cui-plan__marker svg { width: 12px; height: 12px; }
+.cui-plan__marker .cui-spinner { width: 12px; height: 12px; }
+.cui-plan__step--done .cui-plan__marker { border-color: var(--icon-success); color: var(--icon-success); }
+.cui-plan__step--active .cui-plan__marker { border-color: transparent; color: var(--icon-action-primary); }
+.cui-plan__step--waiting .cui-plan__marker { border-color: var(--icon-warning); color: var(--icon-warning); }
+.cui-plan__step--failed .cui-plan__marker { border-color: var(--icon-error); color: var(--icon-error); }
+.cui-plan__text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.cui-plan__label { color: var(--text-body-primary); font-weight: 500; }
+.cui-plan__meta { color: var(--text-neutral-tertiary); font-size: 0.75rem; }
+
+.cui-activity { display: flex; flex-direction: column; gap: var(--spacing-xs); font: 400 0.75rem/1.4 var(--font-sans); color: var(--text-body-secondary); }
+.cui-activity li { display: flex; gap: var(--spacing-md); }
+.cui-activity__time { flex: none; color: var(--text-neutral-tertiary); font-variant-numeric: tabular-nums; }
+
+/* ---------- Messages ---------- */
+.cui-message { display: flex; align-items: flex-start; gap: var(--spacing-md); font: 400 0.875rem/1.45 var(--font-sans); color: var(--text-body-primary); }
+.cui-message__content { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cui-message--user { justify-content: flex-end; }
+.cui-message--user .cui-message__content { max-width: 85%; padding: var(--spacing-md) var(--spacing-lg); border-radius: var(--radius-panel); background: var(--surface-action-secondary-default); }
+.cui-message__cursor { display: inline-block; width: 2px; height: 1em; margin-inline-start: 2px; vertical-align: text-bottom; background: var(--text-body-primary); animation: cui-pulse 1s steps(2) infinite; }
+
+/* ---------- Composer, chips, context, feedback ---------- */
+.cui-composer { display: flex; align-items: flex-end; gap: var(--spacing-md); padding: var(--spacing-md); border: 1px solid var(--border-control); border-radius: var(--radius-control); background: var(--surface-primary); }
+.cui-composer:focus-within { border-color: var(--border-action-primary); box-shadow: inset 0 0 0 1px var(--border-action-primary), var(--focus-ring-brand); outline: 2px solid transparent; }
+.cui-composer__input { flex: 1; min-width: 0; max-height: 160px; padding: var(--spacing-xs); border: 0; background: transparent; color: var(--text-body-primary); font: 400 0.875rem/1.45 var(--font-sans); resize: vertical; outline: none; }
+.cui-composer__input:focus-visible { outline: none; }
+.cui-composer__input::placeholder { color: var(--text-neutral-placeholder); }
+@media (pointer: coarse) { .cui-composer__input { font-size: 1rem; } }
+.cui-chips { display: flex; flex-direction: column; gap: var(--spacing-sm); font: 400 0.75rem/1.4 var(--font-sans); }
+.cui-chips__label, .cui-context__label { color: var(--text-neutral-tertiary); font: 500 0.75rem/1.4 var(--font-sans); }
+.cui-chips__list, .cui-feedback__row, .cui-context { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-sm); }
+.cui-chip { min-height: 28px; padding: var(--spacing-xxs) var(--spacing-lg); border: 1px solid var(--border-primary) !important; border-radius: var(--radius-full); background: var(--surface-primary) !important; font: 500 0.75rem/1.4 var(--font-sans) !important; color: var(--text-body-secondary) !important; text-align: start; }
+.cui-chip:hover { background: var(--surface-secondary) !important; }
+.cui-chip[aria-pressed='true'] { border-color: var(--border-action-primary) !important; background: var(--surface-action-secondary-default) !important; color: var(--text-action-primary) !important; }
+@media (pointer: coarse) { .cui-chip { min-height: 44px; } }
+.cui-feedback { display: flex; flex-direction: column; gap: var(--spacing-sm); }
+
+/* ---------- Evidence and cards ---------- */
+.cui-sources { font: 400 0.75rem/1.4 var(--font-sans); color: var(--text-body-secondary); }
+.cui-sources__summary { min-height: 24px; align-content: center; cursor: pointer; font-weight: 600; color: var(--text-action-primary); }
+.cui-sources__body { display: flex; flex-direction: column; gap: var(--spacing-sm); padding-block-start: var(--spacing-sm); }
+.cui-sources__list { margin: 0; padding-inline-start: var(--spacing-xl) !important; list-style: disc !important; }
+.cui-ai-card { display: flex; flex-direction: column; gap: var(--spacing-lg); padding: var(--spacing-lg); border: 1px solid var(--border-secondary); border-radius: var(--radius-panel); background: var(--surface-primary); font: 400 0.875rem/1.45 var(--font-sans); color: var(--text-body-primary); }
+.cui-ai-card--warning { border-color: var(--border-warning); }
+.cui-ai-card--danger { border-color: var(--border-action-error); }
+.cui-ai-card--success { border-color: var(--border-success); }
+.cui-ai-card__header { display: flex; align-items: center; gap: var(--spacing-md); }
+.cui-ai-card--success .cui-ai-card__header > svg { color: var(--icon-success); }
+.cui-ai-card--danger .cui-ai-card__header > svg { color: var(--icon-error); }
+.cui-ai-card__title { flex: 1; min-width: 0; font: 600 0.875rem/1.45 var(--font-sans); }
+.cui-ai-card__text--muted { color: var(--text-neutral-tertiary); }
+.cui-ai-card__facts { display: flex; flex-direction: column; gap: var(--spacing-xs); margin: 0; }
+.cui-ai-card__facts div { display: flex; justify-content: space-between; gap: var(--spacing-lg); }
+.cui-ai-card__facts dt { color: var(--text-neutral-tertiary); }
+.cui-ai-card__facts dd { margin: 0; text-align: end; font-weight: 500; }
+.cui-ai-card__actions { display: flex; flex-wrap: wrap; gap: var(--spacing-md); }
+
+@media (prefers-reduced-motion: reduce) { .cui-message__cursor { animation: none; } }
+@media (forced-colors: active) { .cui-chip[aria-pressed='true'] { outline: 2px solid Highlight; } .cui-agent-status__dot { forced-color-adjust: none; } }

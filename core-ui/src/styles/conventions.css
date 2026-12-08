@@ -1,0 +1,48 @@
+/*
+ * Conventions borrowed from Saas UI (saas-ui.dev): role radii, control sizes, motion bands,
+ * numbered z-index layers and a density switch. The defaults here are the Core UI Figma sizes.
+ */
+:root {
+  --radius-control: var(--radius-md);
+  --radius-panel: var(--radius-xl);
+  --radius-indicator: var(--radius-sm);
+
+  --size-control-sm: 36px;
+  --size-control-md: 40px;
+  --size-control-lg: 48px;
+  --size-field: 48px;
+
+  --motion-fast: 150ms;
+  --motion-medium: 200ms;
+  --motion-ease: cubic-bezier(0.24, 1, 0.4, 1);
+
+  --layer-1: 1;
+  --layer-2: 10;
+  --layer-3: 100;
+  --layer-4: 1000;
+}
+
+/* data-density="compact" applies Saas UI sizing: 32px controls, 6px radius, 14px text. Mouse only. */
+@media (pointer: fine) {
+  [data-density='compact'] {
+    --radius-control: var(--radius-sm);
+    --radius-panel: var(--radius-md);
+    --radius-indicator: var(--radius-xs);
+    --size-control-sm: 28px;
+    --size-control-md: 32px;
+    --size-control-lg: 40px;
+    --size-field: 32px;
+  }
+  [data-density='compact'] .cui-btn { padding-block: 2px; font-size: 0.875rem; line-height: 1.45; }
+  [data-density='compact'] .cui-btn svg, [data-density='compact'] .cui-btn .cui-spinner { width: 16px; height: 16px; }
+  [data-density='compact'] .cui-btn-group__item { padding-block: 2px; }
+  [data-density='compact'] .cui-field__control { font-size: 0.875rem; line-height: 1.45; }
+  [data-density='compact'] .cui-field__box { padding-inline: var(--spacing-md); }
+  [data-density='compact'] .cui-field__box--select { padding-inline: 0; }
+  [data-density='compact'] .cui-nav__item { min-height: 32px; padding-block: var(--spacing-xs); font-size: 0.875rem; }
+  [data-density='compact'] .cui-nav__item svg { width: 16px; height: 16px; }
+  [data-density='compact'] .cui-menu__item { min-height: 32px; padding-block: var(--spacing-xs); }
+  [data-density='compact'] .cui-tab { min-height: 36px; padding-block: var(--spacing-md); }
+  [data-density='compact'] .cui-table__th, [data-density='compact'] .cui-table__td { padding: var(--spacing-md) var(--spacing-lg); }
+  [data-density='compact'] .cui-pagination__item { min-width: 32px; height: 32px; }
+}

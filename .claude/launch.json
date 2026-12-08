@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "core-ui-site", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "core-ui", "run", "site"], "port": 4180 }
+  ]
+}
